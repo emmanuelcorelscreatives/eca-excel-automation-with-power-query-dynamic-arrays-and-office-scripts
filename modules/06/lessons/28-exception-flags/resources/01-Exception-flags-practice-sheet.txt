@@ -27,6 +27,6 @@ Test 1 — With both accepted periods at 9/1/2026, B3 displays 9/1/2026 and B4 d
 
 Test 2 — With East classified as Retail and West as Wholesale, both row flags display OK and B5 displays 0. In the practice copy, change only East's Classification to Wholesale. East displays CHECK - classification mismatch and B5 displays 1. Restore East to Retail; its flag displays OK and B5 returns to 0.
 
-Use real Excel dates for Period and B2. These formulas use comma-separated arguments.
+Use real Excel dates for Period and B2. Format Control!B3 as a date (for example, custom m/d/yyyy, matching the 9/1/2026 and 10/1/2026 examples) so the MAX result displays the latest accepted date rather than a date serial number. Formatting changes only its display, not the date value or the period-flag comparison. These formulas use comma-separated arguments.
 
 Verified course plan date: 2026-11-04
