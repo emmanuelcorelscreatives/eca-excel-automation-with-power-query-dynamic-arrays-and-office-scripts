@@ -1,0 +1,25 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 21: UNIQUE and lookups
+Resource: UNIQUE and lookup practice layout
+Purpose: Recreate the five-row example in a practice copy and retain the final choice and guarded-lookup formulas.
+
+Use an existing Excel table named tblDeptMonthSummary on a sheet named Summary. Its headers are Month, Department, Total. Enter these five data rows in order; Month must contain Excel dates, not text.
+Month	Department	Total
+=DATE(2026,7,1)	Operations	12500
+=DATE(2026,7,1)	Sales	9800
+=DATE(2026,8,1)	Operations	13400
+=DATE(2026,8,1)	Sales	10600
+=DATE(2026,8,1)	Support	7200
+
+On a separate Report sheet:
+A2: Month
+B2: =DATE(2026,8,1)
+A3: Department
+B3: Sales
+A4: Total
+D1: Departments
+D2: =SORT(UNIQUE(FILTER(tblDeptMonthSummary[Department],tblDeptMonthSummary[Department]<>"")))
+B4: =IF(COUNTIFS(tblDeptMonthSummary[Month],B2,tblDeptMonthSummary[Department],B3)>1,"Duplicate summary key",XLOOKUP(1,(tblDeptMonthSummary[Month]=B2)*(tblDeptMonthSummary[Department]=B3),tblDeptMonthSummary[Total],"No matching summary"))
+
+With these rows, August plus Sales returns 10600; August plus Support returns 7200; July plus Support returns No matching summary. To test the duplicate guard in a practice copy, temporarily add a table row with =DATE(2026,8,1), Sales, 500. August plus Sales then displays Duplicate summary key. Remove that temporary row to restore the five-row example.
+
+Verified course plan date: 2026-11-04

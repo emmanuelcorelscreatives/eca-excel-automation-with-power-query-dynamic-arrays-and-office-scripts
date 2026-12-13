@@ -1,0 +1,26 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 15: Grouping
+Resource: Grouping example and arithmetic check
+Purpose: Small accepted-record example for practicing the department-by-month grouping and checking its count and total.
+
+Example accepted records
+RecordID,Department,ReportDate,Amount
+A101,Sales,2026-09-03,120
+A102,Sales,2026-09-19,80
+A103,Support,2026-09-11,45
+A104,Support,2026-09-29,-5
+A105,Sales,2026-10-02,150
+A106,Support,2026-10-15,55
+A107,Sales,2026-10-27,-20
+A108,Operations,2026-09-08,70
+
+Expected grouped values; row order is not significant
+Department,ReportMonth,RecordCount,TotalAmount
+Sales,2026-09-01,2,200
+Support,2026-09-01,2,40
+Operations,2026-09-01,1,70
+Sales,2026-10-01,2,130
+Support,2026-10-01,1,55
+
+Check: input rows = 8; grouped RecordCount total = 8. Input Amount total = 495; grouped TotalAmount total = 495. Each distinct Department and ReportMonth pair appears once.
+
+Verified course plan date: 2026-11-04

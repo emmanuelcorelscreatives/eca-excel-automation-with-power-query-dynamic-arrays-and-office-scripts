@@ -1,0 +1,27 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 18: Guided build: Transformations and data model
+Resource: Small department-month practice data
+Purpose: Provides exact input rows and expected checkpoints for rehearsing the demonstrated queries.
+
+Practice input for two existing Power Query queries. Use the first block as the accepted-record data behind AcceptedRows and the second as the reference data behind DepartmentLookup. Keep the displayed column names and data types: TransactionDate is date; DepartmentCode and DepartmentName are text; Amount is numeric.
+
+AcceptedRows
+TransactionDate,DepartmentCode,Amount
+2026-08-03,D10,120
+2026-08-19,D10,80
+2026-08-10,D20,70
+2026-08-20,D30,55
+2026-09-02,D10,40
+2026-09-04,D40,35
+
+DepartmentLookup
+DepartmentCode,DepartmentName
+D10,Sales
+D20,Operations
+D20,Operations East
+D30,Finance
+
+Checkpoints: AcceptedRows has 6 records and Amount totals 400. LookupKeyCounts gives D10=1, D20=2, D30=1. KeepOneKeys and SafeLookup retain D10 and D30. MonthlyGroups has 5 department-by-month rows; its RecordCount sums to 6 and TotalAmount sums to 400. The August D10 group has 2 records and 200; the September D10 group has 1 record and 40. DepartmentMonthly retains all 5 groups, with unresolved names for D20 and D40. UnmatchedKeys contains the September D40 group, count 1 and amount 35. DuplicateKeys contains D20 with LookupRows 2.
+
+Product documentation for the demonstrated operations: query references and management ([support.microsoft.com](https://support.microsoft.com/en-us/excel/manage-queries-power-query?utm_source=openai)); multiple-column grouping and aggregations ([learn.microsoft.com](https://learn.microsoft.com/en-us/power-query/group-by?utm_source=openai)); month-start calculation ([learn.microsoft.com](https://learn.microsoft.com/en-gb/powerquery-m/date-startofmonth?utm_source=openai)); left outer and left anti merges ([learn.microsoft.com](https://learn.microsoft.com/en-us/power-query/merge-queries-overview?utm_source=openai)); loading query results to worksheets ([support.microsoft.com](https://support.microsoft.com/en-us/excel/create-load-or-edit-a-query-in-excel-power-query?utm_source=openai)).
+
+Verified course plan date: 2026-11-04

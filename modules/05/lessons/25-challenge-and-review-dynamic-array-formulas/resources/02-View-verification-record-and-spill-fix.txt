@@ -1,0 +1,12 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 25: Challenge and review: Dynamic-array formulas
+Resource: View verification record and spill fix
+Purpose: Keep the fixture, observations, and repeatable correction together in the saved workbook.
+
+On Verification, use columns Check | Expected | Observed | Decision | Evidence. Do not fill Observed or Decision before inspecting the workbook.
+1. New row reaches view. Expected: three rows in View!H5:K7, sorted Marketing 95, Sales 125, Support 80. Evidence: Stage!A6:D6 and View!H5:K7.
+2. Seeded blockage. Expected: #SPILL! at View!H5 while BLOCK_TEST occupies View!I7. Evidence: inspect View!H5 and View!I7 before clearing the marker.
+3. Restored result. Expected: View!I7 is empty; View!H5:K7 again contains the same three sorted rows; the H5 formula is unchanged. Evidence: View!H5:K7 and the H5 formula bar.
+Write the actual result and Pass or Fail for each check. Keep the added row in Stage and save the workbook.
+Repeatable fix: Select the #SPILL! formula cell. Use the error-checking alert's Select Obstructing Cells option to locate a blocker. Inspect its contents; move needed information rather than deleting it. Clear the deliberate test marker. Confirm that the complete result returns and the formula remains in its original anchor cell.
+
+Verified course plan date: 2026-11-04

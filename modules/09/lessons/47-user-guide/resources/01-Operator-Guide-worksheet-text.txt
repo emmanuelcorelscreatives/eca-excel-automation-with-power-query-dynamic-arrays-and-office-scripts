@@ -1,0 +1,37 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 47: User guide
+Resource: Operator Guide worksheet text
+Purpose: Copy-ready wording for the demonstrated guide; replace role names with the owners assigned in your reporting contract.
+
+A1: Operator Guide
+A2: Use the reporting contract for the expected period, files, checks, owners and close deadline.
+A3: Release rule
+B3: Hold release while a required check fails or an exception lacks an approved treatment.
+A5: Signal
+B5: Operator instruction
+C5: Owner, evidence, release
+A6: Normal close
+B6: Confirm expected files, exception treatment and required audit checks against the reporting contract; record the run outcome.
+C6: Operator records evidence in the run log; report approver authorizes release.
+A7: Missing file
+B7: Hold release. Compare expected and received files; record the missing filename and period. Do not assume zero activity.
+C7: Source owner investigates delivery; report approver approves any permitted no-file treatment. Record evidence and decision in the run log.
+A8: Rejected rows
+B8: Hold release pending the contract's treatment. Keep the original input; record period, file, row identifiers, reason and count. Recheck exceptions and audits after correction.
+C8: Source owner corrects the extract; report approver approves any permitted exclusion and release. Link retained evidence from the run log.
+A9: Mapping exception
+B9: Hold release for an unmatched or duplicate department key. Record the key and affected records; recheck exceptions and totals after an approved correction.
+C9: Mapping steward approves the classification; workbook maintainer handles a technical defect. Record approval and resulting status in the run log.
+A10: Audit failure
+B10: Hold release. Capture the check name, displayed values or status, period, and relevant file or key. Recheck after the underlying issue is resolved.
+C10: Assign source or classification issues to their owner; assign calculation or dependency faults to the workbook maintainer. Log resolution; approver authorizes release.
+A11: Recovery decision
+B11: Preserve failed-run inputs and diagnostics. Escalate deadline risk; identify a previously valid version under the recovery procedure. Label its actual period.
+C11: Workbook maintainer identifies the valid version; report approver decides use. Log version, failed run, authorization and retained evidence.
+A12: Issue closeout
+B12: Record period, signal, evidence location, assigned owner, decision or next action, required approver, and final outcome.
+C12: Keep the issue record in the run log with a link or reference to retained evidence.
+A13: Example only
+B13: If a department key is unmapped: hold release, capture the key and affected records, and request an approved classification. Do not guess.
+C13: Assign the mapping steward; log owner and next action. After correction, read exceptions and audits again before requesting release approval.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,45 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 43: Challenge and review: Controlled refresh and recovery
+Resource: Failure and recovery evidence sheet
+Purpose: Record a controlled failed attempt separately from verification of the last accepted report.
+
+TEST ATTEMPT
+Reporting period:
+Operator:
+Attempt date and time:
+Challenge workbook name and location:
+Copied source-folder location:
+Required source files according to prior acceptance record:
+Modified CSV filename:
+Source row identifier:
+Column changed:
+Original value:
+Seeded value: BAD_AMOUNT
+Unchanged original CSV retained at:
+Source-path control checked against copied folder: Yes / No
+Refresh started and completed or failed at:
+Affected query and observed load status:
+Rejected-row reference or exact query error:
+Audit checks that failed or could not complete:
+Report acceptance status checked:
+Attempt outcome: FAILED
+Failed workbook and input evidence locations:
+
+RECOVERY CHECK
+Recovered workbook name or saved-version identifier:
+Known-good source location:
+Independent prior acceptance record and date:
+Period in record / workbook:
+Required source files in record / workbook:
+Accepted rows in record / workbook:
+Rejected rows in record / workbook:
+Source-to-report differences in record / workbook:
+Reported totals in record / workbook:
+Status in record / workbook:
+Each required comparison matches its documented tolerance: Yes / No
+Checker and check time:
+Unresolved connector, permission, or refresh limit, if any:
+Recovery outcome: RECOVERED — VERIFIED only when every required comparison passes; otherwise UNVERIFIED
+
+Keep the failed-attempt entry and its input evidence outside any workbook version that may be restored. Do not replace the prior acceptance record with values from the recovery candidate.
+
+Verified course plan date: 2026-11-04

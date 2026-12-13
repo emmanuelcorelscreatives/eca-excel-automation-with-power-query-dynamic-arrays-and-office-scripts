@@ -1,0 +1,7 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 36: Guided build: Office Scripts automation
+Resource: Office Scripts implementation references
+Purpose: API references for the accompanying code, kept separate from the spoken lesson and visuals.
+
+Run inputs and parameter prompts: ([learn.microsoft.com](https://learn.microsoft.com/en-us/office/dev/scripts/develop/user-input?utm_source=openai)) Named workbook-table lookup: ([learn.microsoft.com](https://learn.microsoft.com/javascript/api/office-scripts/excelscript/excelscript.workbook?utm_source=openai)) Table columns, body range, and row count: ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.table?view=office-scripts&utm_source=openai)) Range values and writing behavior: ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.range?view=office-scripts&utm_source=openai)) Clearing a report range: ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.clearapplyto?view=office-scripts&utm_source=openai)) Script storage and saving: ([learn.microsoft.com](https://learn.microsoft.com/en-us/office/dev/scripts/overview/script-storage?utm_source=openai))
+
+Verified course plan date: 2026-11-04

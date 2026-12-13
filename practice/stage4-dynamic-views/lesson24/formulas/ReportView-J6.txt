@@ -1,0 +1,1 @@
+=IF(G6="No summary for period","",IF(ISNUMBER(H6#)*ISNUMBER(I6#),H6#-I6#,"Review"))

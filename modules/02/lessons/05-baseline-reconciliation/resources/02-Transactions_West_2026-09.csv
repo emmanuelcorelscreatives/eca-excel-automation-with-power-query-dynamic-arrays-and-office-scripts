@@ -1,0 +1,10 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 5: Baseline reconciliation
+Resource: Transactions_West_2026-09.csv
+Purpose: Supplied West September baseline source; save the content as the named CSV file for the Excel demonstration.
+
+TxnDate,TransactionID,Department,Amount_USD
+2026-09-03,W-001,Sales,400.00
+2026-09-11,W-002,Operations,75.25
+2026-09-26,W-003,Operations,-15.00
+
+Verified course plan date: 2026-11-04

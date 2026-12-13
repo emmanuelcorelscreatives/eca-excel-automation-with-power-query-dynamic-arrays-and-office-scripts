@@ -1,0 +1,22 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 46: Handover
+Resource: Handover inventory
+Purpose: Paste into a separate Excel worksheet and complete from the approved workbook, source settings, script storage, test evidence, and named owners.
+
+Item	Location or value	Accountable owner	Evidence or limit
+Working workbook	[Exact approved filename and shared location; distinguish from personal copies]	[Workbook owner]	[How the approved working copy is identified]
+Monthly source folder	[Exact folder read by the query]	[Source-drop owner]	[Required access; local or shared location]
+Expected source files	[Monthly CSV naming pattern, period coverage, and source specification location]	[File supplier]	[Which files belong in the drop]
+Path parameter	[Exact parameter name and current path value]	[Query owner]	[Location in Power Query; access or remapping dependency]
+Preparation script	[Exact script name and OneDrive or SharePoint file location]	[Script and access owner]	[Who can access and maintain the script]
+Tested environment	[Excel application, operating system, and tested account or team]	[Workflow owner]	[Evidence from a successful monthly run]
+Refresh method	[Supported Excel refresh action]	[Routine operator]	[Environment and connections in which it was tested]
+Audit checkpoint	[Exact reconciliation and exception output names]	[Report approval owner]	[Checks required before script preparation]
+Known-good copy	[Exact filename, location, and accepted reporting period]	[Recovery decision owner]	[How the valid copy or version is identified]
+Failed-run evidence	[Location of retained source files and run log]	[Evidence custodian]	[Keep distinct from the recovered workbook]
+Routine owner	[Name or team and contact location]	[Named routine owner]	[Access to source, workbook, audit outputs, and script]
+Backup owner	[Name or team and contact location]	[Named backup]	[Confirmed access to the same necessary components]
+Recovery owner	[Name or team and contact location]	[Named recovery decision owner]	[Authority to approve use of the known-good report]
+Open limitations	[Specific tested connector, permission, storage, or refresh boundary]	[Owner responsible for retesting]	[Do not treat script execution as proof of CSV query refresh]
+Workflow order	Source files → supported refresh → reconciliation and exceptions → script preparation	[Workflow owner]	[Record changes after testing]
+
+Verified course plan date: 2026-11-04

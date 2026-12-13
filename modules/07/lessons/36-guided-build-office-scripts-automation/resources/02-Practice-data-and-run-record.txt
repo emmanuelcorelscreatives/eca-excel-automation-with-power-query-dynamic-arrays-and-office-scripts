@@ -1,0 +1,24 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 36: Guided build: Office Scripts automation
+Resource: Practice data and run record
+Purpose: Reproducible input example and fields for recording an inspected run without presuming its outcome.
+
+Practice source worksheet: Summary
+Excel table name: tblDeptMonthly
+Headers: Period | Department | RecordCount | Amount
+Practice row 1: 2026-10 | Operations | 3 | 1200.50
+Practice row 2: 2026-10 | Sales | 2 | 800
+
+Run record—complete after inspecting the workbook:
+Workbook name: __________
+Script name: Prepare Monthly Report
+Script location: __________
+Run environment: Excel for the web
+Source table: tblDeptMonthly
+Required columns: Period, Department, RecordCount, Amount
+Period parameter: 2026-10
+OutputSheetName parameter: Report_2026_10
+First-run observed result: __________
+Identical-rerun observed sheet count and report rows: __________
+Date and operator: __________
+
+Verified course plan date: 2026-11-04

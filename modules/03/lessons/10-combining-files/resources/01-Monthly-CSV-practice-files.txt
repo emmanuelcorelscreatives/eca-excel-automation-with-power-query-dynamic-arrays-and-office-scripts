@@ -1,0 +1,24 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 10: Combining files
+Resource: Monthly CSV practice files
+Purpose: Reproducible three-file input for the combine-and-check demonstration.
+
+Create a dedicated folder containing only these three plain-text CSV files. Save each block under its indicated filename; the filename itself is not a line in the file. Keep the header as the first line, use commas as separators, and do not add blank lines.
+
+Filename: 2026-01.csv
+EntryID,TransactionDate,Department,Amount
+J001,2026-01-05,Operations,125.00
+J002,2026-01-17,Sales,80.00
+
+Filename: 2026-02.csv
+EntryID,TransactionDate,Department,Amount
+F001,2026-02-03,Sales,90.00
+F002,2026-02-21,Operations,110.00
+
+Filename: 2026-03.csv
+EntryID,TransactionDate,Department,Amount
+M001,2026-03-08,Operations,150.00
+M002,2026-03-19,Sales,70.00
+
+Expected combined shape: Source.Name plus the four CSV columns; six data rows total, two from each named file.
+
+Verified course plan date: 2026-11-04

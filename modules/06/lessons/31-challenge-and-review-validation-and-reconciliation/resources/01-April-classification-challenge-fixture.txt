@@ -1,0 +1,22 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 31: Challenge and review: Validation and reconciliation
+Resource: April classification challenge fixture
+Purpose: Provide a small, reproducible source case and the expected states for an existing department-classification audit.
+
+Practice folder layout: put the connected working source file 2026-04.csv alone in MonthlyCSV. Keep AuditEvidence as a sibling folder, never inside MonthlyCSV. Point the practice copy of the existing monthly workbook at MonthlyCSV using its established source parameter. Do not use the production source folder.
+
+VALID CONTENT OF 2026-04.csv:
+RecordID,Period,DepartmentCode,Classification,Amount
+R104,2026-04,D20,Capital,1250.00
+R105,2026-04,D10,Operating,800.00
+
+EXISTING APPROVED MAP IN THE PRACTICE WORKBOOK:
+DepartmentCode,ExpectedClassification
+D20,Capital
+D10,Operating
+
+SEED ONE FAULT IN THE WORKING CSV: change only the R104 line to:
+R104,2026-04,D20,Operating,1250.00
+
+Use the previously built classification control to compare each accepted row's classification with the approved classification for its department code. In this fixture, the valid state has 0 classification mismatches, 2 accepted rows, and accepted amount 2050. The seeded state has 1 classification mismatch, 2 accepted rows, and accepted amount 2050. After restoring R104 to Capital and refreshing, expect 0 classification mismatches, 2 accepted rows, and accepted amount 2050. Treat those values as expected results to verify against the actual refreshed workbook, not as proof that a refresh occurred. If any other required control fails, overall status must remain failed.
+
+Verified course plan date: 2026-11-04

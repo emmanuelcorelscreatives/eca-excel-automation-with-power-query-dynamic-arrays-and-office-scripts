@@ -1,0 +1,20 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 12: Guided build: Power Query ingestion
+Resource: Practice monthly CSV files
+Purpose: Create the three small, schema-consistent source files used in the demonstration. Save each block under its stated filename as UTF-8 plain text in the same source folder.
+
+monthly_2026-01.csv
+RecordID,TransactionDate,DepartmentCode,Amount
+J001,2026-01-05,D10,100.00
+J002,2026-01-15,D20,25.50
+
+monthly_2026-02.csv
+RecordID,TransactionDate,DepartmentCode,Amount
+F001,2026-02-03,D10,40.00
+F002,2026-02-13,D20,invalid
+
+monthly_2026-03.csv
+RecordID,TransactionDate,DepartmentCode,Amount
+M001,2026-03-11,D10,75.00
+M002,2026-03-21,D20,-10.00
+
+Verified course plan date: 2026-11-04

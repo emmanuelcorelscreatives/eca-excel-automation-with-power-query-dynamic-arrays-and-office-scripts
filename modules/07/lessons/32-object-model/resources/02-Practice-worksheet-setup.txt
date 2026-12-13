@@ -1,0 +1,25 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 32: Object model
+Resource: Practice worksheet setup
+Purpose: Exact small workbook setup and expected values for checking the demonstrated read and write.
+
+Create a worksheet named Report. Enter these cells:
+A1: Department
+B1: Amount
+A2: Sales
+B2: 1200
+A3: Support
+B3: 800
+D1: Period
+D2: April 2026
+
+Create an Excel table from A1:B3, using row 1 as headers, and name the table MonthlySummary. Leave E2:F5 empty before the first run.
+
+First run, expected E2:F5:
+Measure | Value
+Period | April 2026
+Rows | 2
+Amount total | 2000
+
+Then add Operations and 1300 as a new row inside MonthlySummary. After another run, expect Rows 3 and Amount total 3300. If you change D2 to May 2026 and run again, expect the Period result to read May 2026.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,10 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 42: Guided build: Controlled refresh and recovery
+Resource: Transactions_2026-10.csv
+Purpose: Small bad-drop example for a workbook whose established source contract uses these four columns; retain the invalid date unchanged during the run.
+
+TransactionID,TransactionDate,DepartmentCode,Amount
+OCT-001,2026-10-02,D10,125.00
+OCT-002,not-a-date,D20,78.00
+OCT-003,2026-10-19,D10,50.00
+
+Verified course plan date: 2026-11-04

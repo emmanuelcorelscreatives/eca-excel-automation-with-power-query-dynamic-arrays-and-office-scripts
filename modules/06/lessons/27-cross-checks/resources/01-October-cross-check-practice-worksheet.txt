@@ -1,0 +1,27 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 27: Cross-checks
+Resource: October cross-check practice worksheet
+Purpose: Recreate the small example and its six audit differences in Excel.
+
+Create five Excel tables with these exact names and columns. SourceLog: Period,File,SourceRows,SourceAmount; rows: 2026-10,oct_a.csv,3,300 and 2026-10,oct_b.csv,2,260. AcceptedRows: Period,SourceFile,TransactionID,Department,Amount; rows: 2026-10,oct_a.csv,T01,North,100; 2026-10,oct_a.csv,T02,North,120; 2026-10,oct_a.csv,T03,South,80; 2026-10,oct_b.csv,T04,South,160. RejectedRows: Period,SourceFile,TransactionID,Department,Amount,Reason; row: 2026-10,oct_b.csv,[blank],[blank],100,Missing transaction ID. SummaryRows and ReportRows each have Period,Department,RowCount,Amount; rows: 2026-10,North,2,220 and 2026-10,South,2,240. On Audit, enter the text period 2026-10 in B2.
+
+Enter these formulas on Audit:
+B5 =SUMIFS(SourceLog[SourceRows],SourceLog[Period],$B$2)
+B6 =COUNTIFS(AcceptedRows[Period],$B$2)
+B7 =COUNTIFS(RejectedRows[Period],$B$2)
+B8 =SUMIFS(SummaryRows[RowCount],SummaryRows[Period],$B$2)
+B9 =SUMIFS(ReportRows[RowCount],ReportRows[Period],$B$2)
+B11 =SUMIFS(SourceLog[SourceAmount],SourceLog[Period],$B$2)
+B12 =SUMIFS(AcceptedRows[Amount],AcceptedRows[Period],$B$2)
+B13 =SUMIFS(RejectedRows[Amount],RejectedRows[Period],$B$2)
+B14 =SUMIFS(SummaryRows[Amount],SummaryRows[Period],$B$2)
+B15 =SUMIFS(ReportRows[Amount],ReportRows[Period],$B$2)
+B18 =B5-B6-B7
+B19 =ROUND(B11-B12-B13,2)
+B20 =B6-B8
+B21 =ROUND(B12-B14,2)
+B22 =B8-B9
+B23 =ROUND(B14-B15,2)
+
+Expected for these example entries: B5:B9 = 5, 4, 1, 4, 4; B11:B15 = 560, 460, 100, 460, 460; B18:B23 = 0 throughout. SUMIFS adds the specified numeric column for rows meeting the period criterion. ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/sum-values-based-on-multiple-conditions?nochrome=true&utm_source=openai)) COUNTIFS counts rows meeting its criterion. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/ways-to-count-values-in-a-worksheet?utm_source=openai)) Structured references identify named table columns and adjust as table data changes. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables?utm_source=openai))
+
+Verified course plan date: 2026-11-04

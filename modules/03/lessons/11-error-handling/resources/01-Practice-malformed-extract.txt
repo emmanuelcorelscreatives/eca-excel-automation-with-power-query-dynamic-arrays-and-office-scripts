@@ -1,0 +1,10 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 11: Error handling
+Resource: Practice malformed extract
+Purpose: Save this exact text as 2026-10.csv to follow the demonstrated single-file example.
+
+RecordID,Department,Date,Amount
+A101,Operations,2026-10-01,125.50
+A102,Operations,2026-10-02,not-a-number
+A103,Support,2026-10-03,75.00
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 12: Guided build: Power Query ingestion
+Resource: qRejected Power Query expression
+Purpose: Paste into the Advanced Editor of the qRejected reference query.
+
+let
+    Rejected = Table.SelectRows(qIngestion, each [Status] = "Rejected"),
+    Output = Table.SelectColumns(Rejected, {"SourceFile", "SourceRow", "RecordID", "RawDate", "DepartmentCode", "RawAmount", "RejectReason"})
+in
+    Output
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,26 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 31: Challenge and review: Validation and reconciliation
+Resource: Audit review evidence note
+Purpose: Retain the failed observation, its input evidence, the corrective action, and the separately verified repaired observation.
+
+Period: 2026-04
+Practice source: MonthlyCSV/2026-04.csv
+Affected record: R104
+Approved mapping: D20 / Capital
+Seeded source value: D20 / Operating
+Failed control: Classification mismatches
+Expected mismatch count: 0
+Failed observed mismatch count: [enter observed value after completed refresh]
+Failed overall status: [enter observed value]
+Failed loaded-row evidence: [enter R104 values seen in the accepted output]
+Failed workbook snapshot: Audit_Failed_2026-04.xlsx
+Failed source snapshot: 2026-04_failed.csv
+Corrective action: Restore only R104 classification to Capital in the working 2026-04.csv; refresh the separate repaired workbook.
+Repaired loaded-row evidence: [enter R104 values seen after completed refresh]
+Repaired observed mismatch count: [enter observed value]
+Repaired overall status: [enter observed value]
+Repaired workbook: Audit_Repaired_2026-04.xlsx
+Repaired source snapshot: 2026-04_repaired.csv
+Outcome: [record failed test and separately verified repair; if refresh or another required check fails, write not verified]
+Operator and observation time: [enter your own details]
+
+Verified course plan date: 2026-11-04

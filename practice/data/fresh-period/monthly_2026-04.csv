@@ -1,0 +1,4 @@
+RecordID,TransactionDate,DepartmentCode,Amount
+P001,2026-04-02,D10,100.00
+P002,2026-04-10,D20,50.00
+P003,2026-04-20,D10,-5.00

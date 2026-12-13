@@ -1,0 +1,12 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 9: Types and cleaning
+Resource: Monthly_Extract_2026_01.csv
+Purpose: Provides the single monthly CSV extract used to practise deliberate text cleanup and locale-aware date and amount conversion.
+
+RecordID,TransactionDate,DepartmentCode,Description,Amount,Status
+000184,31.01.2026," FIN ","Travel reimbursement ","1.250,50"," approved "
+000185,02.01.2026,"hr","Recruitment fee","875,00","APPROVED"
+000186,07.01.2026," ops","Office
+ supplies","42,75","pending"
+000187,12.01.2026,"IT ","Software renewal","2.400,00","Approved"
+
+Verified course plan date: 2026-11-04

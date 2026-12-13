@@ -1,0 +1,14 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 37: Challenge and review: Office Scripts automation
+Resource: Script challenge evidence record
+Purpose: Record expected and observed outcomes without confusing a successful run message with workbook evidence.
+
+Use these columns in a separate test-record worksheet or file:
+Test | Workbook copy | Script version or saved name | Period input | Output input | Expected behavior | Observed run message | Observed sheet count and names | Observed A1:D2 or absence of output | Result | Evidence location
+First run | Repeat Test | Monthly Prep Challenge | 2026-10 | Monthly Report | One new report sheet; one prepared row | [enter actual] | [enter actual] | [enter actual] | [pass/fail after inspection] | [screenshot or note]
+Second run | Repeat Test | Monthly Prep Challenge | 2026-10 | Monthly Report | Same sheet, cells, and formatting; no added report row | [enter actual] | [enter actual] | [enter actual] | [pass/fail after comparison] | [screenshot or note]
+Missing table | Missing Table Test | Monthly Prep Challenge | 2026-10 | Monthly Report | Error names tblDepartments; no new report | [copy actual error] | [enter actual] | [enter actual] | [pass/fail after inspection] | [screenshot or note]
+Restored table | Missing Table Test | Monthly Prep Challenge | 2026-10 | Monthly Report | Error gone; one correct report | [enter actual] | [enter actual] | [enter actual] | [pass/fail after inspection] | [screenshot or note]
+
+Preserve the untouched fixture, both tested copies, the saved script, and the actual failure message. Add a change record: Script changed? [yes/no]. If yes, retain old and new versions, describe the exact observed failure and reason for the edit, and repeat the full test using fresh copies. If no, record: No script change.
+
+Verified course plan date: 2026-11-04

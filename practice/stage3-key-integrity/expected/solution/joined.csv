@@ -1,0 +1,6 @@
+RecordID,Month,DepartmentKey,Amount,Department
+R001,2026-10,D10,100,Operations
+R002,2026-10,D20,200,Sales
+R003,2026-10,D30,300,Support
+R004,2026-10,D40,400,Finance
+R005,2026-10,D20,50,Sales

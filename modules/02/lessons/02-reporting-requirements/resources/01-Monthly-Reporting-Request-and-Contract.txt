@@ -1,0 +1,47 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 2: Reporting requirements
+Resource: Monthly Reporting Request and Contract
+Purpose: Provides the sample monthly request, the completed reporting contract, and a reusable completion checklist.
+
+WORKBOOK: Monthly Reporting Requirements.xlsx
+
+SHEET: Request
+
+Monthly close reporting request
+
+1. Priya Nair, Data Quality Lead, owns the rejected-row exception list for Data Stewards. It is due on business day 2 at 3:00 PM Eastern Time so malformed or incomplete records can be corrected before reporting.
+
+2. Maya Chen, Reporting Analyst, owns the monthly management pack for the Finance Director. It is due on business day 3 at 10:00 AM Eastern Time for monthly results review and variance follow-up.
+
+3. Liam Osei, Finance Business Partner, owns the department performance view for Department Heads. It is due on business day 4 at 12:00 PM Eastern Time so explanations and corrective actions can be confirmed.
+
+4. Sofia Alvarez, Controller, owns the close sign-off summary for the Chief Financial Officer. It is due on business day 5 at 4:00 PM Eastern Time so the monthly close can be approved or held.
+
+Deadline convention: Business day numbers follow the approved close calendar. All times are Eastern Time.
+
+
+SHEET: Reporting Contract
+
+A1: Monthly Reporting Contract
+A2: Close cycle: Monthly
+A3: Business day numbers follow the approved close calendar; all times are Eastern Time.
+
+PASTE INTO CELL A5 AS TAB-SEPARATED DATA:
+Output ID	Required output	Owner	Intended recipient	Close deadline	Decision supported
+RC-01	Rejected-row exception list	Priya Nair, Data Quality Lead	Data Stewards	Business day 2, 3:00 PM Eastern Time	Correct malformed or incomplete records before reporting
+RC-02	Monthly management pack	Maya Chen, Reporting Analyst	Finance Director	Business day 3, 10:00 AM Eastern Time	Review monthly results and assign variance follow-up
+RC-03	Department performance view	Liam Osei, Finance Business Partner	Department Heads	Business day 4, 12:00 PM Eastern Time	Confirm explanations and corrective actions
+RC-04	Close sign-off summary	Sofia Alvarez, Controller	Chief Financial Officer	Business day 5, 4:00 PM Eastern Time	Approve or hold the monthly close
+
+REPORTING CONTRACT COMPLETION CHECKLIST
+
+[ ] Each required output has its own row.
+[ ] Each output name describes a specific deliverable.
+[ ] Each row has one named accountable owner.
+[ ] Each intended recipient is specific enough to route the output.
+[ ] Each recurring deadline includes a business-day number, time, and time zone.
+[ ] Business-day numbers refer to an agreed close calendar.
+[ ] Each decision begins with a clear action such as correct, review, confirm, approve, or hold.
+[ ] Combined requests have been split when outputs have different owners, recipients, deadlines, or purposes.
+[ ] Any unresolved field is visibly marked Clarification required and is resolved before the contract is agreed.
+
+Verified course plan date: 2026-11-04

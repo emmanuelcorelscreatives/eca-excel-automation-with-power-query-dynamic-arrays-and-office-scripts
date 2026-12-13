@@ -1,0 +1,12 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 12: Guided build: Power Query ingestion
+Resource: Practice-file comparison values
+Purpose: Compare loaded file-level evidence with counts and usable amounts calculated directly from the practice CSV contents.
+
+Expected filenames: monthly_2026-01.csv; monthly_2026-02.csv; monthly_2026-03.csv.
+January: 2 source rows; 2 accepted; 0 rejected; accepted amount 125.50.
+February: 2 source rows; 1 accepted; 1 rejected; accepted amount 40.00. Rejected record F002 has RawAmount invalid.
+March: 2 source rows; 2 accepted; 0 rejected; accepted amount 65.00.
+All files: 6 source rows = 5 accepted + 1 rejected; accepted amount 230.50.
+For each filename, compare source-file record count with SourceRows, and check SourceRows = AcceptedRows + RejectedRows. Compare accepted amounts only with values that can be read as numbers; do not assign a numeric total to the rejected invalid amount.
+
+Verified course plan date: 2026-11-04

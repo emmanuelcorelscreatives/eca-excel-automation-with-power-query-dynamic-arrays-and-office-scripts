@@ -1,0 +1,24 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 8: Source connections
+Resource: Practice monthly source drop
+Purpose: Provide small, reproducible files for testing a folder-path parameter and observing the selected file list.
+
+Create folders C:\Reporting\MonthlyCSV and C:\Reporting\MonthlyCSV_Test. Save the following blocks as separate plain-text files using the exact filenames shown. Put the first three files in MonthlyCSV and the fourth in MonthlyCSV_Test.
+
+Monthly_2026-09.csv
+Period,Department,Amount
+2026-09,Operations,125
+
+Monthly_2026-10.csv
+Period,Department,Amount
+2026-10,Operations,140
+
+README.txt
+Practice folder for monthly source files.
+
+Monthly_2026-11.csv
+Period,Department,Amount
+2026-11,Operations,155
+
+In Power Query, retain files whose Extension is .csv and whose Name begins with Monthly_. Use your supplied files and their real location for the course workbook.
+
+Verified course plan date: 2026-11-04

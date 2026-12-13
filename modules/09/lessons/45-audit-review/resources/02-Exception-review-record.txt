@@ -1,0 +1,11 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 45: Audit review
+Resource: Exception review record
+Purpose: Keep each correction tied to its original alert, authoritative reference, completed refresh, and acceptance decision.
+
+For each flagged key, record: reporting period; key; original check and result; source table or file; source row identifier if available; reference checked and its owner; cause established; exact source change; person making the change; refresh outcome; same-check result after refresh; exception-output result; effects on source, transformed, and reported counts and totals; final decision.
+
+Working sequence: save a separate copy before editing ([support.microsoft.com](https://support.microsoft.com/en-us/office/collab-files/save-back-up-and-recover-a-file-in-microsoft-office?utm_source=openai)); filter the mapping to inspect the flagged rows before deleting anything ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/get-started/filter-for-unique-values-or-remove-duplicate-values?nochrome=true&utm_source=openai)); if an individually established table row is redundant, delete that specific table row ([support.microsoft.com](https://support.microsoft.com/en-au/excel/resize-a-table-by-adding-or-removing-rows-and-columns-in-excel?utm_source=openai)); use the table filter's blank option to locate missing classifications ([support.microsoft.com](https://support.microsoft.com/en-au/excel/resize-a-table-by-adding-or-removing-rows-and-columns-in-excel?utm_source=openai)); refresh worksheet queries after correcting their source, and verify that refresh finishes before relying on loaded results ([support.microsoft.com](https://support.microsoft.com/en-us/excel/refresh-an-external-data-connection-in-excel?utm_source=openai)).
+
+Acceptance rule: retain the initial evidence; do not replace a source correction with an edited audit status, hidden exception, or weakened check. Accept only after the flagged checks and all other required audit checks pass and the report reconciles.
+
+Verified course plan date: 2026-11-04

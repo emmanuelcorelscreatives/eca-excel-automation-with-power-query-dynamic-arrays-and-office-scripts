@@ -1,0 +1,13 @@
+{
+  "sourceRows": 6,
+  "acceptedRows": 5,
+  "rejectedRows": 1,
+  "acceptedAmount": "230.50",
+  "freshPeriod": {
+    "period": "2026-04",
+    "sourceRows": 3,
+    "acceptedAmount": "145.00",
+    "Sales": "95.00",
+    "Operations": "50.00"
+  }
+}

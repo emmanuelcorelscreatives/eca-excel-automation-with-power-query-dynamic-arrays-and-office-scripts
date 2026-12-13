@@ -1,0 +1,36 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 13: Challenge and review: Power Query ingestion
+Resource: IngestionCheck.txt
+Purpose: Record source expectations separately from results read after refresh.
+
+Ingestion challenge verification
+Input files: 2026-09.csv; 2026-10.csv
+
+EXPECTED FROM SOURCE FILES
+2026-09.csv: 2 data rows; Amount total 300
+2026-10.csv: 3 data rows; Amount total 150
+Combined: 5 data rows; Amount total 450
+
+EXPECTED QUERY OUTPUT UNDER THE DOCUMENTED DATE RULE
+2026-09.csv: accepted 2, accepted Amount 300; rejected 0, rejected source Amount 0
+2026-10.csv: accepted 2, accepted Amount 100; rejected 1, rejected source Amount 50
+Combined: accepted 4, accepted Amount 400; rejected 1, rejected source Amount 50
+Expected rejected record: TransactionID 202; raw Date 2026-10-40; source 2026-10.csv
+
+OBSERVED AFTER WORKBOOK REFRESH — COMPLETE FROM LOADED OUTPUTS
+2026-09.csv accepted count: ____; accepted Amount: ____; rejected count: ____; rejected source Amount: ____
+2026-10.csv accepted count: ____; accepted Amount: ____; rejected count: ____; rejected source Amount: ____
+Combined accepted count: ____; accepted Amount: ____; rejected count: ____; rejected source Amount: ____
+Actual diagnostic for TransactionID 202: ____
+
+CHECK
+For each file: source rows = accepted rows + rejected rows: ____
+For each file: source Amount = accepted Amount + preserved rejected source Amount: ____
+TransactionID 202 absent from accepted and present in rejected: ____
+Both source file names present in ingestion outputs: ____
+Decision: Date unresolved; retain rejected row; request corrected source date.
+Workbook copy retained: ____
+Changed input file retained: ____
+Verification completed after loaded-table refresh: ____
+
+
+Verified course plan date: 2026-11-04

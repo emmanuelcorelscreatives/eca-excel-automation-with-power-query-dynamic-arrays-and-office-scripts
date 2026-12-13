@@ -1,0 +1,14 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 40: Version recovery
+Resource: version_recovery_checklist
+Purpose: A concise sequence for restoring a verified workbook while preserving failed-attempt evidence.
+
+1. Identify the last accepted report period and its required audit results.
+2. Copy the failed input without editing it; retain available errors or rejected-row files in a separate evidence folder.
+3. Save a separate copy of any failed workbook state that contains diagnostics you need.
+4. Open the workbook's Version history and inspect a candidate version's contents, not just its timestamp.
+5. Restore only the version you can identify as valid; wait until other editors have finished.
+6. Reopen the restored workbook and verify its report period and required audit results.
+7. Confirm the failed input and diagnostic note remain accessible outside the restored workbook.
+8. Do not refresh against unresolved failed inputs.
+
+Verified course plan date: 2026-11-04

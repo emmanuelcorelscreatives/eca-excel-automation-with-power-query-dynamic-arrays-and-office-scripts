@@ -1,0 +1,52 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 23: Spill behavior
+Resource: Spill behavior practice worksheet
+Purpose: Provides the exact table values, formula, blocker placement, and expected results for repeating the lesson demonstration.
+
+Worksheet name: Exception View
+
+Create an Excel table named tblPerformance beginning in A3.
+
+Department	Variance	Status
+Operations	12500	Review
+Finance	-3200	Review
+Sales	0	Clear
+Customer Support	4800	Review
+Legal	0	Clear
+
+Enter Department in E3 and Variance in F3.
+
+Enter this formula in E4:
+=SORT(FILTER(tblPerformance[[Department]:[Variance]],tblPerformance[Status]="Review","No records"),2,-1)
+
+Initial expected spill range: E4:F6
+Operations	12500
+Customer Support	4800
+Finance	-3200
+
+Practice sequence:
+1. Enter Check owner in F8.
+2. Add Technology, 9100, Review to tblPerformance. The spill should expand successfully through row 7.
+3. Add Human Resources, -750, Review. Cell E4 should display #SPILL! because F8 is obstructing the intended range.
+4. Select E4 and inspect the dashed intended spill border.
+5. Open the error-checking alert and choose Select Obstructing Cells.
+6. Move Check owner from F8 to H4. The result should automatically spill through row 8.
+7. Add Procurement, 6500, Review. The result should expand through row 9 without an error.
+
+Final expected result:
+Operations	12500
+Technology	9100
+Procurement	6500
+Customer Support	4800
+Human Resources	-750
+Finance	-3200
+
+Diagnostic checklist:
+- Select the #SPILL! anchor cell.
+- Inspect the intended spill border.
+- Use Select Obstructing Cells when available.
+- Clear or move the obstructing content.
+- Keep the spilling formula outside the Excel table.
+- Reserve a dedicated output area instead of relying on a few blank rows.
+- Add another qualifying source record to confirm that the result can grow.
+
+Verified course plan date: 2026-11-04

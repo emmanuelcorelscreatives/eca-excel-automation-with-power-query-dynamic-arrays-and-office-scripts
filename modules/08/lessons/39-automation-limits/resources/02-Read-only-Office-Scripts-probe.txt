@@ -1,0 +1,9 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 39: Automation limits
+Resource: Read-only Office Scripts probe
+Purpose: Check whether the tested account can run a script without changing workbook contents.
+
+function main(workbook: ExcelScript.Workbook) {
+  console.log(workbook.getWorksheets().length);
+}
+
+Verified course plan date: 2026-11-04

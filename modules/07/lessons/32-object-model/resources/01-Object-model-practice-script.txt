@@ -1,0 +1,25 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 32: Object model
+Resource: Object model practice script
+Purpose: Copyable Office Script for the demonstrated table read, range read, and range write. API grounding: workbook lookups ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.workbook?view=office-scripts&utm_source=openai)); table data-body access ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.table?view=office-scripts&utm_source=openai)); range reads ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.range?view=office-scripts)); rectangular writes ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.range?view=office-scripts&utm_source=openai)); code-editor execution ([learn.microsoft.com](https://learn.microsoft.com/en-us/office/dev/scripts/resources/samples/excel-calculation?utm_source=openai)).
+
+function main(workbook: ExcelScript.Workbook) {
+  const report = workbook.getWorksheet("Report");
+  const summary = workbook.getTable("MonthlySummary");
+
+  const period = report.getRange("D2").getValue();
+  const rows = summary.getRangeBetweenHeaderAndTotal().getValues();
+
+  let total = 0;
+  for (const row of rows) {
+    total += Number(row[1]);
+  }
+
+  report.getRange("E2:F5").setValues([
+    ["Measure", "Value"],
+    ["Period", period],
+    ["Rows", rows.length],
+    ["Amount total", total]
+  ]);
+}
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,1 @@
+=IF(COUNTIF(tblDeptMonth[Period],$B$2)=0,"No summary for period",LET(keys,FILTER(tblDeptMonth[DeptKey],tblDeptMonth[Period]=$B$2),IF(MAX(COUNTIFS(tblDeptMonth[Period],$B$2,tblDeptMonth[DeptKey],keys))>1,"Duplicate summary key","OK")))

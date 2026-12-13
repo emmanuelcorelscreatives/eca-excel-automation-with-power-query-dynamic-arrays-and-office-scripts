@@ -1,0 +1,14 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 40: Version recovery
+Resource: recovery_evidence.txt
+Purpose: A short, fillable diagnostic note to store beside an unedited copy of the failed input.
+
+FAILED-ATTEMPT EVIDENCE
+Attempt workbook: [exact filename, if one was saved]
+Retained input: [exact filename]
+Where the unedited input copy is stored: [folder]
+Observed error or failed check: [copy the exact message, or describe only what was visible]
+Other retained diagnostic files: [exact filenames, if any]
+
+Keep this note and the copied input separate from the restored report. Do not replace an observation with an untested explanation.
+
+Verified course plan date: 2026-11-04

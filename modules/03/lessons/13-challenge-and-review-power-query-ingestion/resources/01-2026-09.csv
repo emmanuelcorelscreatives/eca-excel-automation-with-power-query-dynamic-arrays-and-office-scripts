@@ -1,0 +1,10 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 13: Challenge and review: Power Query ingestion
+Resource: 2026-09.csv
+Purpose: Unchanged comparison extract for the ingestion challenge.
+
+TransactionID,Date,Department,Amount
+101,2026-09-03,Sales,100
+102,2026-09-18,Operations,200
+
+
+Verified course plan date: 2026-11-04

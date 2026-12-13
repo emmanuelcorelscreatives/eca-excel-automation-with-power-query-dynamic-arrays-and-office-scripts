@@ -1,0 +1,17 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 39: Automation limits
+Resource: Environment preflight record
+Purpose: Copy-ready rows for recording tests without presuming their outcomes.
+
+Create a worksheet named Preflight. Use these tab-separated entries; replace Not tested only after performing that operation.
+Operation	Setup	Action	Evidence	Status	Operator needed	Tested on	Next step
+Source access		Open the actual monthly source location		Not tested			
+Source permissions		Inspect Data Source Settings for this workbook		Not tested			
+Desktop refresh		Run Refresh All; inspect loaded outputs and established checks		Not tested			
+Office Scripts availability		Inspect Automate and the script editor		Not tested			
+Office Scripts run		Run the read-only worksheet-count probe		Not tested			
+Web refresh		Test this workbook and its actual source in Excel for the web		Not tested			
+Power Automate		Run a hosted exercise only if available and authorized		Not tested			
+
+Use Worked only with observed evidence; use Blocked for an attempted operation that could not complete; retain Not tested when no test was performed. Record the actual Excel product and build, source location, account role, test date, prompts requiring operator action, and the person or team responsible for a blocked step. Never enter credentials or tokens.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,38 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 38: Execution sequence
+Resource: Monthly Procedure Gate Checklist
+Purpose: Provide a reusable gated sequence for checking sources, verifying refresh, approving reconciliation, and authorizing script-only report preparation.
+
+MONTHLY PROCEDURE GATE CHECKLIST
+
+Reporting period: ____________________
+Workbook: ___________________________
+Approved source location: ___________________________
+Approved refresh action: ____________________________
+
+Sequence	Stage	Required action	Evidence to inspect	Proceed when	Status
+1	Source checks	Compare the expected source drop with the reporting requirements and workbook controls.	Expected files are present; filenames identify the intended period; no unexpected alternative file is being treated as the source; source path and reporting-period control agree.	Every required source condition is observable and correct.	PASS / HOLD
+2	Supported refresh	Perform the approved refresh action in the tested Excel environment and allow it to finish.	No refresh error is displayed; refresh activity has finished; loaded outputs visibly include the intended reporting period; accepted and rejected outputs are available as designed.	The refresh result is verified from the loaded workbook state, not merely from clicking the refresh command.	PASS / HOLD
+3	Reconciliation	Read every required result on the existing audit dashboard.	Required count, total, period, classification, and exception checks meet their declared rules; no required audit result has an unresolved failure.	Every required reconciliation check permits preparation to proceed.	PASS / HOLD
+4	Script-only preparation	Run the approved preparation script with the reconciled reporting period and intended output location.	The intended report output exists or has been updated; the displayed period is correct; the expected structure and formatting are present; no conflicting report output was produced.	The prepared output matches the period that passed reconciliation.	COMPLETE / HOLD
+
+DECISION RULES
+
+1. Complete the stages only in sequence: source checks, supported refresh, reconciliation, then script-only preparation.
+2. Record PASS only when you can point to the listed evidence.
+3. If a gate is HOLD, stop before the following stage.
+4. A refresh command click is not refresh evidence; inspect the completed and loaded workbook state.
+5. A successful preparation script is not refresh evidence.
+6. Do not run report preparation until the reconciliation gate is PASS.
+7. If a refresh occurs after reconciliation or preparation, repeat the affected verification and reconciliation gates before accepting the prepared report.
+
+EVIDENCE NOTES
+
+Source checks: ____________________________________________________________________
+
+Refresh verification: ______________________________________________________________
+
+Reconciliation result: ______________________________________________________________
+
+Prepared-output verification: ______________________________________________________
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,55 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 35: Idempotence
+Resource: Idempotent preparation script
+Purpose: Paste-ready standalone Office Script for the two-run exercise.
+
+function main(workbook: ExcelScript.Workbook) {
+  const period = "2026-10";
+  const reportName = `Report_${period.replace("-", "_")}`;
+
+  let report = workbook.getWorksheet(reportName);
+  if (!report) {
+    report = workbook.addWorksheet(reportName);
+  }
+
+  report.getRange("A1:D2").setValues([
+    ["Monthly report", "", "", ""],
+    ["Period", period, "State", "Prepared"]
+  ]);
+
+  const preparedArea = report.getRange("A1:D5");
+  preparedArea.getFormat().getFill().setColor("#F3F6FA");
+  const header = report.getRange("A1:D1");
+  header.getFormat().getFill().setColor("#17365D");
+  header.getFormat().getFont().setColor("#FFFFFF");
+  header.getFormat().getFont().setBold(true);
+  preparedArea.getFormat().autofitColumns();
+
+  let log = workbook.getWorksheet("PreparationLog");
+  if (!log) {
+    log = workbook.addWorksheet("PreparationLog");
+  }
+  log.getRange("A1:C1").setValues([
+    ["Period", "Report sheet", "Prepared area"]
+  ]);
+  log.getRange("A1:C1").getFormat().getFont().setBold(true);
+
+  const lastRow = log.getUsedRange(true).getRowCount();
+  let targetRow = lastRow + 1;
+
+  if (lastRow > 1) {
+    const periods = log.getRange(`A2:A${lastRow}`).getValues();
+    for (let i = 0; i < periods.length; i++) {
+      if (periods[i][0] === period) {
+        targetRow = i + 2;
+        break;
+      }
+    }
+  }
+
+  log.getRange(`A${targetRow}:C${targetRow}`).setValues([
+    [period, reportName, "A1:D5"]
+  ]);
+  log.getRange("A1:C1").getFormat().autofitColumns();
+}
+
+Verified course plan date: 2026-11-04

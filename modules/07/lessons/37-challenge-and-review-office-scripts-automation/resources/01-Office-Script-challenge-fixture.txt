@@ -1,0 +1,45 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 37: Challenge and review: Office Scripts automation
+Resource: Office Script challenge fixture
+Purpose: A small, reproducible workbook and saved script for testing repeat runs and missing-table behavior.
+
+Create a clean Excel workbook with no Monthly Report sheet. On a sheet named Transactions, enter the following tab-separated cells in A1:C3 and make them an Excel table named tblTransactions:
+Period	Department	Amount
+2026-10	Operations	120
+2026-10	Sales	80
+
+On a sheet named Departments, enter these cells in A1:B3 and make them an Excel table named tblDepartments:
+Department	Owner
+Operations	Jordan
+Sales	Taylor
+
+In Excel for the web, use Automate > New Script > Create in Code Editor. Save the following as Monthly Prep Challenge. Keep this saved script unchanged during a test cycle. Make two workbook copies from the clean fixture before running it.
+
+function main(
+  workbook: ExcelScript.Workbook,
+  reportingPeriod: string = "2026-10",
+  outputSheetName: string = "Monthly Report"
+) {
+  const requiredTables = ["tblTransactions", "tblDepartments"];
+  for (const name of requiredTables) {
+    if (!workbook.getTable(name)) {
+      throw new Error(`Missing required table: ${name}. No report was prepared.`);
+    }
+  }
+
+  const transactionCount = workbook.getTable("tblTransactions")!.getRowCount();
+  const departmentCount = workbook.getTable("tblDepartments")!.getRowCount();
+  let report = workbook.getWorksheet(outputSheetName);
+  if (!report) {
+    report = workbook.addWorksheet(outputSheetName);
+  }
+  report.getRange("A1:D2").setValues([
+    ["Period", "Transactions", "Departments", "Status"],
+    [reportingPeriod, transactionCount, departmentCount, "Prepared"]
+  ]);
+  report.getRange("A1:D1").getFormat().getFont().setBold(true);
+  report.getRange("A:D").getFormat().autofitColumns();
+}
+
+Fixture-specific expected output after a successful run: one Monthly Report sheet; A1:D1 = Period, Transactions, Departments, Status; A2:D2 = 2026-10, 2, 2, Prepared. After a second identical run, expect the same sheet and cells. In a clean copy with tblDepartments converted to a range, expect an error containing Missing required table: tblDepartments. No report was prepared. and no new Monthly Report sheet. These are expected results, not recorded observations.
+
+Verified course plan date: 2026-11-04

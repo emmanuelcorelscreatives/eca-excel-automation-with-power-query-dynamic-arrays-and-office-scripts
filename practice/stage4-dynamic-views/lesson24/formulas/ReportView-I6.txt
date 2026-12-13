@@ -1,0 +1,1 @@
+=IF(G6="No summary for period","",LET(lookupKeys,$B$2&"|"&G6#,sourceKeys,tblDeptMonth[Period]&"|"&tblDeptMonth[DeptKey],XLOOKUP(lookupKeys,sourceKeys,tblDeptMonth[Target],"Missing")))

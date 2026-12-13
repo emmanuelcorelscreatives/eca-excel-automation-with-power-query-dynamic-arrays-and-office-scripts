@@ -1,0 +1,33 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 48: Guided build: Capstone monthly reporting
+Resource: START_HERE.txt
+Purpose: Top-level package entry point and location map.
+
+MONTHLY REPORTING — START HERE
+
+Package owner: [name and contact]
+Reporting contract owner: [name and contact]
+Second-operator test contact: [name and contact]
+Package version and date: [version; date]
+
+1. Open Working/Monthly_Report_TEST.xlsx for the handover test. Enter the production workbook’s exact name and location here before release: [location]. Do not use the test copy as an accepted monthly report.
+2. Controlled source drop: [exact location]. The workbook’s existing source-path parameter is [actual name and value]. Its custodian is [name]. Keep original monthly files unchanged.
+3. Tested refresh environment: Excel for Microsoft 365 on Windows; folder connection at the location above. If this is not your tested configuration, replace this line with the configuration you actually tested.
+4. Follow Monthly_Runbook.txt. Stop at every stated failure decision.
+5. Evidence and decision record: Evidence/. Known-good workbook or recovery route: Recovery/[exact file] or [cloud workbook location and accepted version identifier].
+6. Preparation script: [actual script name]. Access method: [team SharePoint script or workbook association]. Readable source copy: [location]. Required inputs: reporting period [format]; output location [format]. Script custodian: [name]. Verify access under the second operator’s account.
+
+WORKBOOK LOCATION MAP — replace bracketed entries with actual names
+Reporting-period input: [sheet/cell or named input]; owner [name].
+Accepted records: [table/sheet]; source [query/output]; audit check [actual check].
+Rejected records and diagnostics: [table/sheet]; source [query/output]; review owner [name].
+Department-by-month summary: [table/sheet]; source accepted records; audit check [actual check].
+Unmatched or duplicate department keys: [table/sheet]; review owner [name]; blocking rule [rule].
+Exception/performance view: [sheet/range]; source [controlled table]; audit check [actual check].
+Audit results: [sheet/range]; required pass conditions [location].
+Prepared report: [sheet or destination]; required period [input]; owner and close deadline [contract reference].
+Run log: [sheet/file]; recorded by [role].
+
+ACCESS CHECK — second operator records observed access, not an assumed pass
+Workbook [yes/no, date]; Sources [yes/no, date]; script [yes/no, date]; Evidence [yes/no, date]; Recovery location [yes/no, date]. Stop and resolve missing access before the independent test.
+
+Verified course plan date: 2026-11-04

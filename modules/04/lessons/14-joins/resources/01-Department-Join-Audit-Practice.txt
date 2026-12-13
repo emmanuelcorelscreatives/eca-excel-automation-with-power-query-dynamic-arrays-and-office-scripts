@@ -1,0 +1,46 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 14: Joins
+Resource: Department Join Audit Practice
+Purpose: Provides the exact transaction and department-reference fixture used to practise selecting a join, finding an unmatched code, and detecting row multiplication.
+
+SHEET: Accepted_Transactions
+
+TransactionID,ReportingDate,DeptCode,Amount,SourceFile
+TRX-1001,2026-09-30,D010,1250.00,2026-09.csv
+TRX-1002,2026-09-30,D020,875.00,2026-09.csv
+TRX-1003,2026-09-30,D010,430.00,2026-09.csv
+TRX-1004,2026-09-30,D030,2200.00,2026-09.csv
+TRX-1005,2026-09-30,D999,640.00,2026-09.csv
+TRX-1006,2026-09-30,D020,310.00,2026-09.csv
+TRX-1007,2026-09-30,D040,990.00,2026-09.csv
+TRX-1008,2026-09-30,D030,525.00,2026-09.csv
+
+SHEET: Department_Reference
+
+DeptCode,DepartmentName,Region
+D010,Finance,West
+D020,Operations,Central
+D020,Operations Legacy,Central
+D030,Sales,East
+D040,People,Central
+
+JOIN AUDIT
+
+1. Input query: Accepted_Transactions
+2. Input row count: 8
+3. Lookup query: Department_Reference
+4. Join columns: DeptCode to DeptCode
+5. Primary join: Left outer
+6. Expanded fields: DepartmentName and Region
+7. Expanded output row count: 10
+8. Multiplied key: D020
+9. Affected transaction IDs: TRX-1002 and TRX-1006
+10. Unmatched key: D999
+11. Unmatched transaction ID: TRX-1005
+12. Diagnostic join: Left anti
+13. Expected left anti row count: 1
+
+INTERPRETATION
+
+A left outer join preserves all eight accepted transactions. D999 remains visible with null lookup fields. Because D020 occurs twice in the lookup, each D020 transaction expands to two output rows. The two affected transactions add two rows, increasing the expanded result from eight rows to ten.
+
+Verified course plan date: 2026-11-04

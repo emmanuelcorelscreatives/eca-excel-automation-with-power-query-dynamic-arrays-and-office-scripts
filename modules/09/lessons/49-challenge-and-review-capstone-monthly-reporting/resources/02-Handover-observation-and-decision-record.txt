@@ -1,0 +1,16 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 49: Challenge and review: Capstone monthly reporting
+Resource: Handover observation and decision record
+Purpose: Capture expected versus observed behavior, evidence, revisions, and the final acceptance decision without inventing test results.
+
+Run identification: test date ______ | reporting period ______ | second analyst ______ | silent observer ______ | workbook location ______ | workbook version before test ______ | runbook version ______ | test-input folder ______.
+
+For each milestone, fill in: milestone | runbook step or expected decision | analyst action or observed result | evidence filename or location | pass/fail/not tested | runbook change needed.
+Milestones: input and access check; supported refresh completion; source/accepted/exception counts; source-to-report totals; audit release decision; report preparation; prepared-output check; seeded unmatched-key detection; stop-and-escalate decision; failed-run label; preservation of failed inputs and workbook; selection of approved prior version; restoration; verification of restored report; repeat of any failed check.
+
+Seed record: source file ______ | source row identifier ______ | original department key ______ | test key DEPT_TEST_UNMAPPED | good fixture location ______ | changed fixture location ______.
+
+Recovery record: approved version identified by ______ | failed evidence preserved at ______ | active bad fixture removed by ______ | restored version ______ | restored period ______ | verification evidence ______.
+
+Decision: checks independently passed ______ | checks failed ______ | revised runbook step and revision date ______ | repeated checks and results ______ | valid report version ______ | unresolved limitation ______ | issue owner ______ | acceptance decision and approver ______.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,48 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 30: Guided build: Validation and reconciliation
+Resource: Audit dashboard practice worksheet
+Purpose: Provide reproducible practice inputs, the dashboard layout, exact formulas, and the expected acceptance condition.
+
+Use an Excel workbook with these existing tables. Period values in every table and Audit!B2 must be real Excel dates set to the first day of the month; format their display separately. Practice period: October 1, 2026. Expected-file table tblExpectedFiles columns: Period, FileName, ExpectedRows, ExpectedAmount, ObservedCount, ManifestCount. Practice rows: (October 1, 2026, Oct_A.csv, 2, 125.00) and (October 1, 2026, Oct_B.csv, 1, 75.00). Observed folder-inventory table tblObservedFiles columns: Period, FileName, SourceRows, SourceAmount, ExpectedCount. Practice rows: (October 1, 2026, Oct_A.csv, 2, 125.00) and (October 1, 2026, Oct_B.csv, 1, 75.00). The inventory must come from observed files, not from accepted rows. tblAccepted must have Period and Amount; practice rows for October have Amount values 50.00, 75.00, and 75.00. tblRejected has Period and no October rows. tblInputStatus has Period and Result; its one October row has Result PASS. tblPeriodFlags has Period and IsStale; its one October row has Boolean FALSE. tblClassificationExceptions has Period and no October rows. Keep the existing structures and checks that produce these evidence tables.
+
+Calculated table columns:
+tblExpectedFiles[ObservedCount]: =COUNTIFS(tblObservedFiles[Period],[@Period],tblObservedFiles[FileName],[@FileName])
+tblExpectedFiles[ManifestCount]: =COUNTIFS(tblExpectedFiles[Period],[@Period],tblExpectedFiles[FileName],[@FileName])
+tblObservedFiles[ExpectedCount]: =COUNTIFS(tblExpectedFiles[Period],[@Period],tblExpectedFiles[FileName],[@FileName])
+
+Audit layout: A2 Reporting period; B2 a real date, October 1, 2026, displayed with custom format yyyy-mm. A5:E5: Check | Actual | Expected | Result | Read this result. A6:A15: Input status; File count; File identities; Source rows; Ingestion rows; Rejected rows; Source amount; Report amount; Stale period; Classification exceptions. A17 Overall result. Suggested E6:E15: Inspect the period input checks; Inspect file counts; Inspect file names and duplicates; Inspect manifest and source-row totals; Inspect accepted and rejected row evidence; Inspect rejected records; Inspect manifest and source amounts; Inspect accepted-record amounts; Inspect the period flag; Inspect classification exception records.
+
+B6 =IF(COUNTIFS(tblInputStatus[Period],$B$2)=1,XLOOKUP($B$2,tblInputStatus[Period],tblInputStatus[Result],"MISSING"),"MISSING")
+C6: PASS
+D6 =IF(B6="PASS","PASS","FAIL")
+B7 =COUNTIFS(tblExpectedFiles[Period],$B$2)
+C7 =COUNTIFS(tblObservedFiles[Period],$B$2)
+D7 =IF(AND(B7>0,B7=C7),"PASS","FAIL")
+B8 =COUNTIFS(tblExpectedFiles[Period],$B$2,tblExpectedFiles[ObservedCount],"<>1")+COUNTIFS(tblExpectedFiles[Period],$B$2,tblExpectedFiles[ManifestCount],"<>1")+COUNTIFS(tblObservedFiles[Period],$B$2,tblObservedFiles[ExpectedCount],"<>1")
+C8: 0
+D8 =IF(AND(B7>0,B8=0),"PASS","FAIL")
+B9 =SUMIFS(tblExpectedFiles[ExpectedRows],tblExpectedFiles[Period],$B$2)
+C9 =SUMIFS(tblObservedFiles[SourceRows],tblObservedFiles[Period],$B$2)
+D9 =IF(AND(D8="PASS",B9=C9),"PASS","FAIL")
+B10 =COUNTIFS(tblAccepted[Period],$B$2)+COUNTIFS(tblRejected[Period],$B$2)
+C10 =C9
+D10 =IF(AND(D9="PASS",B10=C10),"PASS","FAIL")
+B11 =COUNTIFS(tblRejected[Period],$B$2)
+C11: 0
+D11 =IF(B11=C11,"PASS","FAIL")
+B12 =SUMIFS(tblExpectedFiles[ExpectedAmount],tblExpectedFiles[Period],$B$2)
+C12 =SUMIFS(tblObservedFiles[SourceAmount],tblObservedFiles[Period],$B$2)
+D12 =IF(AND(D8="PASS",ROUND(B12-C12,2)=0),"PASS","FAIL")
+B13 =SUMIFS(tblAccepted[Amount],tblAccepted[Period],$B$2)
+C13 =C12
+D13 =IF(AND(D10="PASS",D11="PASS",D12="PASS",ROUND(B13-C13,2)=0),"PASS","FAIL")
+B14 =IF(COUNTIFS(tblPeriodFlags[Period],$B$2)=1,COUNTIFS(tblPeriodFlags[Period],$B$2,tblPeriodFlags[IsStale],TRUE),1)
+C14: 0
+D14 =IF(B14=C14,"PASS","FAIL")
+B15 =COUNTIFS(tblClassificationExceptions[Period],$B$2)
+C15: 0
+D15 =IF(B15=C15,"PASS","FAIL")
+D17 =IF(COUNTIF(D6:D15,"PASS")=10,"PASS","FAIL")
+
+Apply conditional formatting to D6:D15 and D17: cells equal to PASS get a green fill; cells equal to FAIL get a red fill. With precisely the practice inputs above, the expected calculated results are ten PASS values and Overall result PASS. Acceptance for a real period requires refreshed evidence for that selected period, all ten individual checks showing PASS, and Overall result showing PASS. Retain the practice inputs with the saved workbook.
+
+Verified course plan date: 2026-11-04

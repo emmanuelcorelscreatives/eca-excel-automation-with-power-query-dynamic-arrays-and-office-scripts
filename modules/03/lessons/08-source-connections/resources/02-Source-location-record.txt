@@ -1,0 +1,15 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 8: Source connections
+Resource: Source-location record
+Purpose: Capture the path assumption and file-selection rule used by the connection.
+
+Query name: MonthlyFiles
+Parameter name: MonthlyFolder
+Parameter type: Text
+Current Value: [full, accessible path to the supplied monthly CSV folder]
+Folder assumption: [dedicated drop; note whether subfolders are permitted]
+Intended filename rule: [actual rule for the supplied monthly extracts]
+Selected filenames observed: [list names from the refreshed query preview]
+Folder Path observed: [record the path shown for selected files]
+Connection check: [confirm that changing only MonthlyFolder changes the listed source files]
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,29 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 42: Guided build: Controlled refresh and recovery
+Resource: Run_Evidence_2026-10.txt
+Purpose: Separate evidence record to complete from observed screens, independent of the workbook being recovered.
+
+Attempted period: 2026-10
+Operator: 
+Excel application and operating system: 
+Candidate workbook: Monthly_Report_2026-10_CANDIDATE.xlsx
+Source folder: C:\Reporting\Staging\2026-10
+Files found, including required historical files: 
+Source-check outcome: 
+Refresh action and observed completion or error: 
+Rejected-row output and diagnostic observed: 
+Audit period and observed results: 
+Office Script run? No; preparation skipped after failed acceptance.
+Run outcome and reason: 
+Failed workbook retained at: 
+Bad source retained at: 
+Previous accepted workbook: Monthly_Report_2026-09_ACCEPTED.xlsx
+September acceptance record location: 
+Previously accepted report period, counts and totals: 
+Recovered operational workbook: Monthly_Report.xlsx
+Recovered period, counts, totals and audit results checked against acceptance record: 
+Refresh-on-open setting observed: 
+Recovery outcome and handoff note: 
+
+Interface references: Excel's desktop "Refresh All" updates workbook connections; Power Query Editor preview refresh does not itself update worksheet outputs. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/refresh-an-external-data-connection-in-excel?utm_source=openai)) The "Queries & Connections" pane provides query and load details, and connection properties include the refresh-on-open setting. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/manage-queries-power-query?utm_source=openai)) OneDrive and SharePoint workbook versions can be inspected and restored; restoring a version replaces the current one. ([support.microsoft.com](https://support.microsoft.com/en-us/office/collab-files/restore-a-previous-version-of-a-file-without-unwanted-changes?utm_source=openai))
+
+Verified course plan date: 2026-11-04

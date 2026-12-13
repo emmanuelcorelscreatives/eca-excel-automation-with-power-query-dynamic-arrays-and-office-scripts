@@ -1,0 +1,41 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 48: Guided build: Capstone monthly reporting
+Resource: Evidence_and_Decision_Record.txt
+Purpose: Numbered evidence index, independent-test record, and final acceptance template.
+
+EVIDENCE INDEX — attach actual files or records; PENDING is not PASS
+For every item record reporting period, date/time, person, observed result, file location, and reviewer.
+01_Setup_Access: workbook, sources, script, evidence, and recovery access; status [PENDING/PASS/FAIL].
+02_Source_Manifest: expected filenames and actual observed filenames; status [PENDING/PASS/FAIL].
+03_Prior_Accepted: prior accepted period, workbook/version location, run-log reference; status [PENDING/PASS/FAIL].
+04_Missing_File_Test: file moved to hold, manifest observation, STOP decision, escalation; status [PENDING/PASS/FAIL].
+05_Corrected_Refresh: file restored, new manifest observation, refresh application and method, completion or error; status [PENDING/PASS/FAIL].
+06_Reconciliation: source/accepted/rejected counts, applicable amounts, summary comparison, period, exceptions, rule-by-rule dispositions; status [PENDING/PASS/FAIL].
+07_Script_Check: script access, inputs, first-run output, repeated-run observation; status [PENDING/PASS/FAIL].
+08_Second_Operator_Test: colleague, account and access, controls used, audit observations, output found, recovery route identified, questions or blocks; status [PENDING/PASS/FAIL].
+09_Decision_Record: both attempts, changes made, repeated results, remaining limits, owner, proposed improvement, final decision; status [PENDING/ACCEPTED/STOPPED].
+
+SECOND-OPERATOR OBSERVATIONS
+Name/account role: [ ] | Test copy and period: [ ] | Date/time: [ ]
+START_HERE followed without verbal guidance? [observed answer]
+Workbook/source/script access: [observed answer and any barrier]
+Expected versus observed file list: [ ]
+Refresh application and controls used: [ ]
+Source count [ ]; accepted [ ]; rejected [ ]; count difference [ ]; applicable amount difference [ ]; summary difference [ ].
+Exceptions found and disposition: [ ]
+Script inputs and prepared output location, if allowed: [ ]
+Prior accepted version or copy identified for recovery: [ ]
+Questions requiring help: [ ]
+Second-operator conclusion and signature/date: [ ]
+
+FINAL DECISION
+Reporting period: [ ] | Test environment: [ ] | Source location: [ ]
+Failure observed and stop decision: [ ]
+Correction and repeated check: [ ]
+All required reporting-contract conditions satisfied? [observed answer and evidence item]
+Independent test completed without unresolved access or instruction gaps? [observed answer]
+Accepted output location and approval owner: [ ]
+Remaining operational limit and owner: [ ]
+Most useful proposed next improvement and owner: [ ]
+Decision: [PENDING / ACCEPTED / STOPPED]. Approved by [name], [date/time].
+
+Verified course plan date: 2026-11-04

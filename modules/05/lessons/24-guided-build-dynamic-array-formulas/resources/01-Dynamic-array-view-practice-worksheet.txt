@@ -1,0 +1,47 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 24: Guided build: Dynamic-array formulas
+Resource: Dynamic-array view practice worksheet
+Purpose: Provides the exact practice rows, formula anchors, and expected values for the guided build.
+
+Create these sheets in one Excel for Microsoft 365 workbook.
+
+SummaryData — convert A1:D5 to a table named tblDeptMonth:
+Period	DeptKey	Actual	Target
+M2026-10	D10	120	100
+M2026-10	D20	85	90
+M2026-10	D30	40	50
+M2026-09	D10	95	100
+
+ExceptionsData — convert A1:D4 to a table named tblExceptions:
+Period	RecordID	DeptKey	Issue
+M2026-10	R103	D20	Missing owner
+M2026-10	R108	D30	Invalid amount
+M2026-09	R088	D10	Missing owner
+
+ReportView: B1 = Period; B2 = M2026-10. A5:C5 = RecordID, DeptKey, Issue. G5:J5 = DeptKey, Actual, Target, Difference. Enter each formula in its anchor cell only.
+
+A6:
+=SORT(FILTER(tblExceptions[[RecordID]:[Issue]],tblExceptions[Period]=$B$2,"No exceptions"),1,1)
+
+G6:
+=LET(period,$B$2,keys,FILTER(tblDeptMonth[DeptKey],tblDeptMonth[Period]=period,""),IF(COUNTIF(tblDeptMonth[Period],period)=0,"No summary for period",SORT(UNIQUE(keys))))
+
+H6:
+=IF(G6="No summary for period","",LET(lookupKeys,$B$2&"|"&G6#,sourceKeys,tblDeptMonth[Period]&"|"&tblDeptMonth[DeptKey],XLOOKUP(lookupKeys,sourceKeys,tblDeptMonth[Actual],"Missing")))
+
+I6:
+=IF(G6="No summary for period","",LET(lookupKeys,$B$2&"|"&G6#,sourceKeys,tblDeptMonth[Period]&"|"&tblDeptMonth[DeptKey],XLOOKUP(lookupKeys,sourceKeys,tblDeptMonth[Target],"Missing")))
+
+J6:
+=IF(G6="No summary for period","",IF(ISNUMBER(H6#)*ISNUMBER(I6#),H6#-I6#,"Review"))
+
+Growth-test rows: add M2026-10, D40, 70, 65 inside tblDeptMonth; add M2026-10, R111, D10, Missing owner inside tblExceptions.
+
+Expected M2026-10 results after the additions:
+Exceptions: R103 / D20 / Missing owner; R108 / D30 / Invalid amount; R111 / D10 / Missing owner.
+Performance: D10 / 120 / 100 / 20; D20 / 85 / 90 / -5; D30 / 40 / 50 / -10; D40 / 70 / 65 / 5.
+
+Expected M2026-09 results: exception R088 / D10 / Missing owner; performance D10 / 95 / 100 / -5.
+
+FormulaMap: record anchors ReportView!A6, ReportView!G6, ReportView!H6, ReportView!I6, and ReportView!J6. Reserve A:C and G:J below row 5 for their spills. Document this fix: if an anchor displays #SPILL!, inspect its intended result area and move accidental content outside the reserved columns; edit the anchor, not a spilled result cell. Save as MonthlyViewDemo.xlsx.
+
+Verified course plan date: 2026-11-04

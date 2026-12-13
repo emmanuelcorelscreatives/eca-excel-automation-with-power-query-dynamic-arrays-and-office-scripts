@@ -1,0 +1,6 @@
+Period,Department,RecordCount,Amount
+2026-01,Operations,1,25.50
+2026-01,Sales,1,100.00
+2026-02,Sales,1,40.00
+2026-03,Operations,1,-10.00
+2026-03,Sales,1,75.00

@@ -1,0 +1,17 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 25: Challenge and review: Dynamic-array formulas
+Resource: Dynamic-array challenge fixture
+Purpose: Recreate the small, repeatable stage table and view used in the demonstration.
+
+In an Excel workbook, name three worksheets Stage, View, and Verification. On Stage, enter these tab-separated values in A1:D5:
+Period	Department	Result	Amount
+2026-10	Sales	Exception	125
+2026-10	Support	Exception	80
+2026-10	Operations	OK	300
+2026-09	Sales	Exception	40
+Convert A1:D5 to an Excel table and name it tblStage. Keep the Period entries as text and Amount entries as numbers. On View, enter Period, Department, Result, Amount in H4:K4. Enter this formula only in H5:
+=SORT(FILTER(tblStage[[Period]:[Amount]],(tblStage[Period]="2026-10")*(tblStage[Result]="Exception"),"No exceptions"),2,1)
+The initial matching rows are Sales 125 and Support 80. For the new-row test, enter this tab-separated row in Stage!A6:D6, ensuring it joins tblStage:
+2026-10	Marketing	Exception	95
+The expected matching order is Marketing 95, Sales 125, Support 80. For the reversible blockage test, first preserve the H5 formula text, clear H5, enter BLOCK_TEST in View!I7, and restore the formula to H5. After observing #SPILL!, clear only the marker in I7.
+
+Verified course plan date: 2026-11-04

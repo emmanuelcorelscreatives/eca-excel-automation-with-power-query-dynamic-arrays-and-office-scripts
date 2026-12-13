@@ -1,0 +1,74 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 9: Types and cleaning
+Resource: Types_and_Cleaning_Contract
+Purpose: Documents the intended type, locale and permitted cleaning operation for every column in the sample extract.
+
+MONTHLY EXTRACT TYPE AND CLEANING CONTRACT
+
+Source file: Monthly_Extract_2026_01.csv
+Source date convention: German (Germany), day-dot-month-dot-year
+Source number convention: German (Germany), period thousands separator and comma decimal separator
+
+COLUMN RULES
+
+[ ] RecordID
+Final type: Text
+Cleaning: None
+Reason: Identifier; preserve leading zeroes
+Representative result: 000184
+
+[ ] TransactionDate
+Final type: Date
+Conversion: Change Type using Locale
+Locale: German (Germany)
+Representative source: 31.01.2026
+Representative meaning: January 31, 2026
+
+[ ] DepartmentCode
+Final type: Text
+Cleaning: Clean, Trim, UPPERCASE
+Representative source: " FIN "
+Representative result: FIN
+
+[ ] Description
+Final type: Text
+Cleaning: Clean, Trim
+Case conversion: None
+Representative source: A value containing an embedded line break between Office and supplies
+Representative result: Office supplies
+
+[ ] Amount
+Final type: Fixed Decimal Number
+Conversion: Change Type using Locale
+Locale: German (Germany)
+Representative source: 1.250,50
+Representative numeric result: 1250.50
+
+[ ] Status
+Final type: Text
+Cleaning: Clean, Trim, UPPERCASE
+Representative sources: " approved ", APPROVED, pending, Approved
+Representative results: APPROVED, PENDING
+
+EXPECTED APPLIED STEPS
+
+[ ] Source
+[ ] Promoted Headers
+[ ] All columns staged as text
+[ ] Clean selected text
+[ ] Trim selected text
+[ ] Normalize department and status
+[ ] Date parsed with German locale
+[ ] Amount parsed with German locale
+
+FINAL VERIFICATION
+
+[ ] RecordID retains leading zeroes
+[ ] TransactionDate has the Date type
+[ ] Amount has the Fixed Decimal Number type
+[ ] No final column has the Any type
+[ ] DepartmentCode contains FIN, HR, OPS and IT
+[ ] Status contains APPROVED and PENDING
+[ ] Column quality shows all four sample records as valid
+[ ] Applied steps have meaningful names and descriptions
+
+Verified course plan date: 2026-11-04

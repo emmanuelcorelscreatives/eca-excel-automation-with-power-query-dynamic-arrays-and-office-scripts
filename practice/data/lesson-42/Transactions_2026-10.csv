@@ -1,0 +1,4 @@
+TransactionID,TransactionDate,DepartmentCode,Amount
+OCT-001,2026-10-02,D10,125.00
+OCT-002,not-a-date,D20,78.00
+OCT-003,2026-10-19,D10,50.00

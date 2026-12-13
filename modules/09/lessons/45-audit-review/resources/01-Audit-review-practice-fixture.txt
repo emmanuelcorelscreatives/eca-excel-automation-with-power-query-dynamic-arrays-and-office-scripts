@@ -1,0 +1,28 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 45: Audit review
+Resource: Audit review practice fixture
+Purpose: Provide small, explicit records for following the D10 and D20 review in a working copy.
+
+Illustrative practice records; enter them only in a practice copy whose source tables and checks are set up for this exercise.
+
+DepartmentMap — tblDepartmentMap, before correction
+DepartmentKey,Classification
+D10,Operations
+D10,Operations
+D20,
+D30,Sales
+
+ApprovedDepartments — reference for the same reporting period
+DepartmentKey,Classification
+D10,Operations
+D20,Services
+D30,Sales
+
+Transactions — tblAcceptedTransactions
+DepartmentKey,Amount
+D10,120
+D20,80
+D30,50
+
+Source transaction count: 3. Source amount total: 250. A report that expands two matches for the D10 transaction would count its 120 twice, producing 370 instead of 250. Do not substitute these illustrative records or reference values for an actual approved source.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,20 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 26: Input validation
+Resource: Input validation setup and test
+Purpose: A compact reference for recreating and testing the two operator input rules.
+
+Sheet: Control
+A2: Reporting period
+B2: Operator input; display format mmm yyyy
+A3: Review team
+B3: Operator input
+D1: Approved review teams
+D2: Finance
+D3: Operations
+
+B2 data validation: Allow = Custom; Formula = =IFERROR(AND(ISNUMBER(B2),DAY(B2)=1),FALSE). Input message title: Reporting period. Input message: Enter the first day of the month as a date, for example 3/1/2026. Error Alert: enabled; Style = Stop. Error title: Use a month-start date. Error message: Enter a date on day 1 of the month, such as 3/1/2026.
+
+B3 data validation: Allow = List; Source = =$D$2:$D$3; In-cell dropdown = enabled. Input message title: Review team. Input message: Choose the team assigned to review this reporting period. Error Alert: enabled; Style = Stop. Error title: Choose an approved team. Error message: Select Finance or Operations from the list.
+
+Direct-entry tests: Type 3/15/2026 in B2 and confirm the Stop alert; cancel the entry. Type 3/1/2026 in B2 and confirm acceptance and a Mar 2026 display. Type Sales in B3 and confirm the Stop alert; cancel the entry. Select Finance from the B3 dropdown and confirm acceptance. Check that both required inputs are filled before using the report.
+
+Verified course plan date: 2026-11-04

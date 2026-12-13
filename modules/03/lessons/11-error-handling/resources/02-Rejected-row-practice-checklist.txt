@@ -1,0 +1,11 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 11: Error handling
+Resource: Rejected-row practice checklist
+Purpose: Check that the practice workbook retains both row-level evidence and a visible source-level interruption note.
+
+□ Import the CSV with Transform Data; retain Amount as source text before attempting conversion. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files?utm_source=openai))
+□ Use try to capture conversion success or an error record; inspect HasError, Value, and Error. ([learn.microsoft.com](https://learn.microsoft.com/en-us/power-query/error-handling?source=recommendations&utm_source=openai))
+□ Reference CheckedRows into AcceptedRows and RejectedRows rather than deleting the bad record. ([learn.microsoft.com](https://learn.microsoft.com/ga-ie/power-query/queries-pane?utm_source=openai))
+□ Load both outputs as worksheet tables; retain RecordID, Source.Name, original Amount, and diagnostic fields on RejectedRows. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/create-load-or-edit-a-query-in-excel-power-query?utm_source=openai))
+□ Treat a source-level refresh error separately from a row-level conversion error; record the observed interruption beside the outputs. ([learn.microsoft.com](https://learn.microsoft.com/en-us/power-query/dealing-with-errors?utm_source=openai))
+
+Verified course plan date: 2026-11-04

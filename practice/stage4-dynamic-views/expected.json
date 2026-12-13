@@ -1,0 +1,94 @@
+{
+  "lesson24": {
+    "initialOct": {
+      "exceptionRecords": [
+        "R103",
+        "R108"
+      ],
+      "performance": [
+        [
+          "D10",
+          120,
+          100,
+          20
+        ],
+        [
+          "D20",
+          85,
+          90,
+          -5
+        ],
+        [
+          "D30",
+          40,
+          50,
+          -10
+        ]
+      ]
+    },
+    "grownOct": {
+      "exceptionRecords": [
+        "R103",
+        "R108",
+        "R111"
+      ],
+      "performance": [
+        [
+          "D10",
+          120,
+          100,
+          20
+        ],
+        [
+          "D20",
+          85,
+          90,
+          -5
+        ],
+        [
+          "D30",
+          40,
+          50,
+          -10
+        ],
+        [
+          "D40",
+          70,
+          65,
+          5
+        ]
+      ],
+      "actual": 315,
+      "target": 305,
+      "difference": 10
+    },
+    "September": {
+      "exceptionRecords": [
+        "R088"
+      ],
+      "difference": -5
+    },
+    "noPeriod": [
+      "No exceptions",
+      "No summary for period"
+    ],
+    "duplicateRule": "Any repeated selected (Period,DeptKey) is HOLD; do not trust first XLOOKUP match."
+  },
+  "lesson25": {
+    "initialOrder": [
+      "Sales",
+      "Support"
+    ],
+    "grownOrder": [
+      "Marketing",
+      "Sales",
+      "Support"
+    ],
+    "initialAmount": 205,
+    "grownAmount": 300,
+    "grownSpill": "H5:K7",
+    "blocker": "I7",
+    "expectedBlockedAnchor": "#SPILL!"
+  },
+  "nativeExecution": "NOT RUN"
+}

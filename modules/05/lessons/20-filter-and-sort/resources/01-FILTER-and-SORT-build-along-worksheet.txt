@@ -1,0 +1,19 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 20: FILTER and SORT
+Resource: FILTER and SORT build-along worksheet
+Purpose: Provide a small, clearly identified practice table, exact formulas, and expected checks.
+
+Practice data for a table named tblDepartmentMonth on a sheet named Summary. Column order: Department | ReportMonth | Actual | Budget. Enter ReportMonth values as Excel dates, not text.
+Facilities | 4/1/2026 | 11900 | 12000
+Facilities | 5/1/2026 | 12800 | 12000
+Operations | 4/1/2026 | 32600 | 33000
+Operations | 5/1/2026 | 34200 | 33000
+Support | 4/1/2026 | 17500 | 18000
+Support | 5/1/2026 | 17800 | 18000
+
+On ReportView, enter the selected date in B2. Put Department, ReportMonth, Actual, and Budget in A5:D5. Enter formulas in A6, outside any Excel table. Initial selection formula: =FILTER(tblDepartmentMonth,tblDepartmentMonth[ReportMonth]=$B$2)
+Sorted selection formula: =SORT(FILTER(tblDepartmentMonth,tblDepartmentMonth[ReportMonth]=$B$2),3,-1)
+Final formula with an empty-match message: =IF(COUNTIF(tblDepartmentMonth[ReportMonth],$B$2)=0,"No matching rows",SORT(FILTER(tblDepartmentMonth,tblDepartmentMonth[ReportMonth]=$B$2),3,-1))
+
+Expected checks for this practice data: B2 = 5/1/2026 returns Operations 34200, Support 17800, Facilities 12800, in that order. B2 = 4/1/2026 returns Operations 32600, Support 17500, Facilities 11900. B2 = 6/1/2026 displays No matching rows. These are expected results for the supplied practice values, not reported business results.
+
+Verified course plan date: 2026-11-04

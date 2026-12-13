@@ -1,0 +1,1 @@
+=SORT(FILTER(tblStage[[Period]:[Amount]],(tblStage[Period]="2026-10")*(tblStage[Result]="Exception"),"No exceptions"),2,1)

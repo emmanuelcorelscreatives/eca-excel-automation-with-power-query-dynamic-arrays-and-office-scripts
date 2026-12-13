@@ -1,0 +1,6 @@
+Month,Department,RecordCount,TotalAmount
+2026-10,,1,400
+2026-10,Operations,1,100
+2026-10,Sales,2,250
+2026-10,Sales Legacy,2,250
+2026-10,Support,1,300

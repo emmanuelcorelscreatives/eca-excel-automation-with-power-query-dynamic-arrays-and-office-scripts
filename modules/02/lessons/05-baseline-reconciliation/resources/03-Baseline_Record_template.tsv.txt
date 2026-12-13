@@ -1,0 +1,7 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 5: Baseline reconciliation
+Resource: Baseline_Record_template.tsv
+Purpose: Optional header row to paste into a separate blank Excel workbook before recording the demonstrated figures.
+
+Period	Source file	Data rows	Net amount USD	Count basis	Amount basis
+
+Verified course plan date: 2026-11-04

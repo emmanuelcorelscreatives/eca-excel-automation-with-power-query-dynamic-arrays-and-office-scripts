@@ -1,0 +1,25 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 22: LET and reusable logic
+Resource: LET reporting-formula practice sheet
+Purpose: Recreate the demonstration and compare the original reporting formula with its LET rewrite.
+
+In an Excel workbook, create a sheet named Summary. Enter these columns in A1:D1: Department | ReportMonth | Actual | Budget. Enter the following rows, using real Excel dates in ReportMonth rather than text:
+Sales | 10/1/2026 | 120000 | 100000
+Sales | 10/1/2026 | 30000 | 25000
+Operations | 10/1/2026 | 85000 | 90000
+Sales | 11/1/2026 | 50000 | 50000
+Make the range an Excel table and name it tblDeptMonth.
+
+Create a sheet named Report. Set A1 to Reporting month and B1 to the date 10/1/2026. Set A3:D3 to Department | Original | LET rewrite | Comparison. Set A4 to Sales and A5 to Operations.
+
+In B4, enter:
+=IF(SUMIFS(tblDeptMonth[Budget],tblDeptMonth[Department],A4,tblDeptMonth[ReportMonth],$B$1)=0,"No budget",SUMIFS(tblDeptMonth[Actual],tblDeptMonth[Department],A4,tblDeptMonth[ReportMonth],$B$1)/SUMIFS(tblDeptMonth[Budget],tblDeptMonth[Department],A4,tblDeptMonth[ReportMonth],$B$1)-1)
+
+In C4, enter:
+=LET(reportMonth,$B$1,dept,A4,actualTotal,SUMIFS(tblDeptMonth[Actual],tblDeptMonth[Department],dept,tblDeptMonth[ReportMonth],reportMonth),budgetTotal,SUMIFS(tblDeptMonth[Budget],tblDeptMonth[Department],dept,tblDeptMonth[ReportMonth],reportMonth),IF(budgetTotal=0,"No budget",actualTotal/budgetTotal-1))
+
+In D4, enter:
+=IF(B4=C4,"Match","Review")
+
+Format B4:C5 as percentages with two decimal places. Select B4:D5 and use Home > Fill > Down. With B1 set to 10/1/2026, the Sales results are 20.00% and the Operations results round to -5.56%; both comparisons read Match. Set B1 to 11/1/2026 to check the equal Sales amounts and the zero matching Operations budget total. Restore B1 to 10/1/2026 when finished.
+
+Verified course plan date: 2026-11-04

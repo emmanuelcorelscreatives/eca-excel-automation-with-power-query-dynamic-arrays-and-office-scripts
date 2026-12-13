@@ -1,0 +1,14 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 6: Guided build: Workbook contract and data structure
+Resource: Example output register for the workbook skeleton
+Purpose: Paste the tab-separated register into Control cell A1; replace example assignments and adapt the outputs, sources, and rules to the completed reporting contract.
+
+Output	Destination sheet	Planned table	Source	Validation rule	Owner	Close deadline
+Monthly raw rows	Raw_Monthly	tblRawMonthly	Monthly CSV files identified through Inputs.SourceFolder	Loaded row count agrees with source rows by file; baseline-period Amount total agrees with recorded baseline	Reporting analyst	Close day 2
+Accepted rows	Staged_Accepted	tblAccepted	Raw_Monthly (planned tblRawMonthly)	Accepted row count plus rejected row count equals raw row count	Reporting analyst	Close day 2
+Rejected rows	Staged_Rejected	tblRejected	Raw_Monthly (planned tblRawMonthly)	Accepted row count plus rejected row count equals raw row count; every rejected row has a RejectReason	Reporting analyst	Close day 2
+Department monthly summary	Dept_Month	tblDeptMonth	Staged_Accepted (planned tblAccepted); Dept_Lookup (planned tblDeptLookup)	One row per ReportingMonth and DepartmentCode; RowCount and AmountTotal agree with accepted rows having a valid department match	Reporting analyst	Close day 2
+Exception list	Exceptions	tblExceptions	Staged_Rejected (planned tblRejected); department-code mismatches against Dept_Lookup	Every rejected row and unmatched department code requiring attention has an exception with a nonblank Issue	Reporting analyst	Close day 2
+Monthly report	Report	tblMonthlyReport	Dept_Month (planned tblDeptMonth)	Each department-month summary appears once; reported RowCount and AmountTotal agree with Dept_Month	Report owner	Close day 3
+Audit status	Audit	tblAuditChecks	Inputs; Raw_Monthly; Staged_Accepted; Staged_Rejected; Dept_Month; Report	Each required check identifies ReportingMonth and has Expected, Actual, Difference, and an interpretable Status	Report owner	Close day 3
+
+Verified course plan date: 2026-11-04

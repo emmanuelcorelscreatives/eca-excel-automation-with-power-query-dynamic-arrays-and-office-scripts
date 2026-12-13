@@ -1,0 +1,33 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 19: Challenge and review: Transformations and data model
+Resource: Stage 3 key-integrity challenge fixture
+Purpose: Provide reproducible accepted records, the seeded department lookup, and the approved lookup used for the correction.
+
+Use a working copy of the Stage 3 workbook. Put the first block in an Excel table named AcceptedRows and the second in a separate Excel table named DepartmentMap. Month is a text period in this fixture; Amount is numeric. Connect these tables to the existing Stage 3 accepted-record, lookup, left-outer joined-detail, department-by-month summary, unmatched-key, and duplicate-key query pattern. Keep a copy of the seeded DepartmentMap before editing it.
+
+AcceptedRows
+RecordID	Month	DepartmentKey	Amount
+R001	2026-10	D10	100
+R002	2026-10	D20	200
+R003	2026-10	D30	300
+R004	2026-10	D40	400
+R005	2026-10	D20	50
+
+Seeded DepartmentMap
+DepartmentKey	Department
+D10	Operations
+D20	Sales
+D20	Sales Legacy
+D30	Support
+
+Approved DepartmentMap after investigation
+DepartmentKey	Department
+D10	Operations
+D20	Sales
+D30	Support
+D40	Finance
+
+Query checks: UnmatchedKeys is the accepted records with no department-key match. DuplicateKeys groups DepartmentMap by DepartmentKey, counts lookup rows, and retains counts greater than one. JoinedRows is a left outer merge of AcceptedRows to DepartmentMap on DepartmentKey, with Department expanded. DepartmentMonthSummary groups joined detail by Month and Department and sums Amount. Load the two exception outputs to the Audit sheet.
+
+Before correction, expect five accepted records totaling 1050; UnmatchedKeys contains R004/D40/400; DuplicateKeys contains D20 with LookupRows 2; expanded JoinedRows has seven rows totaling 1300. After the approved lookup correction and refresh, expect empty exception outputs, five joined rows totaling 1050, and October department totals of Operations 100, Sales 250, Support 300, and Finance 400.
+
+Verified course plan date: 2026-11-04

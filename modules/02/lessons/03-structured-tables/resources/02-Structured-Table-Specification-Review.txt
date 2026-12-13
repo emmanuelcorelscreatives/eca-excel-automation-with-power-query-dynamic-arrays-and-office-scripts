@@ -1,0 +1,33 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 3: Structured tables
+Resource: Structured Table Specification Review
+Purpose: Review planned Excel table names and column definitions before other workbook components depend on them.
+
+TABLE NAMES
+[ ] Each table name describes one stable collection of records.
+[ ] Each table name begins with tbl_.
+[ ] Each table name is unique within the workbook.
+[ ] Names contain no spaces and do not resemble cell references.
+[ ] Names do not contain a reporting month, temporary owner, or version label.
+
+ROW MEANING
+[ ] The meaning of one row is clear for every planned table.
+[ ] Lookup tables identify the field expected to be unique.
+[ ] Transaction tables identify the field expected to distinguish each record.
+
+COLUMN DEFINITIONS
+[ ] Every column name is clear and specific.
+[ ] Each column stores one business idea.
+[ ] Similar fields use the same spelling across tables.
+[ ] Meaning describes the business purpose of the field.
+[ ] ExpectedType identifies the broad kind of value.
+[ ] ExpectedContents defines allowed values, format, or blank policy.
+[ ] Required states whether a blank is acceptable.
+[ ] Example contains a value that follows the definition.
+
+KEYS
+[ ] Each planned primary key is marked.
+[ ] Each planned foreign key is marked.
+[ ] Matching key columns have compatible meanings and expected contents.
+[ ] Any expected uniqueness rule is written explicitly.
+
+Verified course plan date: 2026-11-04

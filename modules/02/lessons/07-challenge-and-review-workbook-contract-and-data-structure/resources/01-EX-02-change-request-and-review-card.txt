@@ -1,0 +1,29 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 7: Challenge and review: Workbook contract and data structure
+Resource: EX-02 change-request and review card
+Purpose: Provides the exact seeded request, initial contract gap, and a compact record to use while comparing the request with the revised workbook.
+
+CHANGED REQUEST — enter on Reporting_Request if it is not already supplied in your exercise workbook.
+Output ID: EX-02
+Output: Unclassified transactions list
+Owner: Reporting analyst
+Close deadline: With monthly department report
+Definition: For the selected month, list each eligible transaction whose department code is blank or absent from the controlled department list; include transaction identifier.
+
+SEEDED CONTROL STATE — locate this row in the existing contract table.
+Output ID: EX-02
+Output: Unclassified transactions list
+Owner: Reporting analyst
+Close deadline: With monthly department report
+Source: [blank]
+Validation rule: [blank]
+
+DECISION NOTE — record before and after the edit.
+Output ID: EX-02
+Expected: Named sources and validation tied to request definition
+Observed: Control source and validation rule blank
+Correction: Source: tblTransactions; tblDepartments. Rule: selected-month eligible transaction identifiers with blank or unlisted department appear exactly once.
+Outcome: Resolved in revised contract
+
+REVIEW: Compare EX-02 across the request and Control. Confirm one contract row, matching owner and deadline, both planned sources, and a rule that checks the selected-month transaction identifiers exactly once. Retain the revised workbook with the decision note.
+
+Verified course plan date: 2026-11-04

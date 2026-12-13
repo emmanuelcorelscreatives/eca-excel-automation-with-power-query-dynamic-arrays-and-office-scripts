@@ -1,0 +1,21 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 3: Structured tables
+Resource: Structured Table Planning Dictionary
+Purpose: Paste into cell A1 of the Data Dictionary worksheet to create the table and column specification demonstrated in the lesson.
+
+TableName	ColumnName	Meaning	ExpectedType	ExpectedContents	KeyRole	Required	Example
+tbl_ReportContract	OutputName	Required report output	Text	Unique approved output name	Primary key	Yes	Department Monthly Summary
+tbl_ReportContract	Owner	Role or team responsible for the output	Text	Nonblank role or team name	None	Yes	Finance Manager
+tbl_ReportContract	CloseDeadline	Latest approved completion time	Date and time	Valid deadline for the reporting close	None	Yes	2026-11-05 12:00
+tbl_Transactions	TransactionID	Unique identifier for one source record	Text	Nonblank and unique across accepted records	Primary key	Yes	TXN-2026-10-0001
+tbl_Transactions	ReportingPeriod	Month assigned to the record	Date	First calendar day of the reporting month	None	Yes	2026-10-01
+tbl_Transactions	TransactionDate	Date the transaction occurred	Date	Valid calendar date	None	Yes	2026-10-14
+tbl_Transactions	DepartmentCode	Department identifier supplied with the record	Text	Value expected in tbl_Departments[DepartmentCode]	Foreign key	Yes	D020
+tbl_Transactions	DepartmentClass	Classification supplied with the record	Text	Operations, Sales, or Corporate	None	Yes	Operations
+tbl_Transactions	Amount	Signed transaction value	Decimal number	Number in reporting currency; negatives allowed	None	Yes	1250.75
+tbl_Transactions	SourceFile	File that supplied the record	Text	File name including extension	None	Yes	Transactions_2026-10.csv
+tbl_Departments	DepartmentCode	Stable department identifier	Text	Nonblank and unique	Primary key	Yes	D020
+tbl_Departments	DepartmentName	Approved department name	Text	Nonblank descriptive name	None	Yes	Customer Operations
+tbl_Departments	ExpectedClass	Approved department classification	Text	Operations, Sales, or Corporate	None	Yes	Operations
+tbl_Departments	ActiveFlag	Whether the department is valid for current reporting	Text	Yes or No	None	Yes	Yes
+
+Verified course plan date: 2026-11-04

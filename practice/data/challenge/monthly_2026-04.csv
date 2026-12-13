@@ -1,0 +1,4 @@
+RecordID,TransactionDate,DepartmentCode,Amount
+C001,2026-04-02,D99,100.00
+C002,2026-04-40,D20,50.00
+C003,2026-04-20,D10,invalid

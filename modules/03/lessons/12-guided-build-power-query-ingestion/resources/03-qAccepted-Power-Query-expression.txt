@@ -1,0 +1,11 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 12: Guided build: Power Query ingestion
+Resource: qAccepted Power Query expression
+Purpose: Paste into the Advanced Editor of the qAccepted reference query.
+
+let
+    Accepted = Table.SelectRows(qIngestion, each [Status] = "Accepted"),
+    Output = Table.SelectColumns(Accepted, {"SourceFile", "SourceRow", "RecordID", "TransactionDate", "DepartmentCode", "Amount"})
+in
+    Output
+
+Verified course plan date: 2026-11-04

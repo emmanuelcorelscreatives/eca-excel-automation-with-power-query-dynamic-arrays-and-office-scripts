@@ -1,0 +1,19 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 35: Idempotence
+Resource: Two-run comparison
+Purpose: Record the workbook evidence before and after an identical rerun.
+
+Keep the period at 2026-10 for both runs.
+
+After run 1:
+- Number of sheet tabs named Report_2026_10: ____
+- Number of PreparationLog data rows with period 2026-10: ____
+- Report_2026_10 cells A1:D5 show the intended title, period, state, and formatting: ____
+
+After run 2, without changing the inputs:
+- Number of sheet tabs named Report_2026_10: ____
+- Number of PreparationLog data rows with period 2026-10: ____
+- Report_2026_10 cells A1:D5 show the intended title, period, state, and formatting: ____
+
+Expected for a successful comparison: one named report sheet and one matching data row after each run; the prepared area remains in place.
+
+Verified course plan date: 2026-11-04

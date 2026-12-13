@@ -1,0 +1,28 @@
+{
+  "acceptedRows": 5,
+  "acceptedAmount": "1050.00",
+  "starter": {
+    "joinedRows": 7,
+    "joinedAmount": "1300.00",
+    "inflation": "250.00",
+    "unmatchedRecords": 1,
+    "duplicateKeys": 1,
+    "validatedSummary": "ERROR"
+  },
+  "solution": {
+    "joinedRows": 5,
+    "joinedAmount": "1050.00",
+    "inflation": "0.00",
+    "unmatchedRecords": 0,
+    "duplicateKeys": 0,
+    "validatedSummaryRows": 4
+  },
+  "solutionDepartmentAmounts": {
+    "Operations": "100.00",
+    "Sales": "250.00",
+    "Support": "300.00",
+    "Finance": "400.00"
+  },
+  "nativeExecution": "NOT RUN",
+  "overallAcceptance": "NOT VERIFIED"
+}

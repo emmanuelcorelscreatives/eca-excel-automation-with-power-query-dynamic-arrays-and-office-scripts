@@ -1,0 +1,7 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 35: Idempotence
+Resource: Office Scripts API reference notes
+Purpose: Technical grounding for the companion script.
+
+The Excel for the web Code Editor supports creating and running a script from the Automate tab. ([learn.microsoft.com](https://learn.microsoft.com/en-us/office/dev/scripts/resources/samples/excel-calculation?utm_source=openai)) A workbook can look up a worksheet by name, returning undefined when it is absent, and can add a named worksheet. ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.workbook?view=office-scripts&utm_source=openai)) Worksheet ranges support reading and setting cell values. ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.range?view=office-scripts&utm_source=openai)) A value-only used range excludes cells used solely for formatting when identifying the record area. ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.range?view=office-scripts&utm_source=openai)) Office Scripts range formatting supports the fill and font operations used in the example. ([learn.microsoft.com](https://learn.microsoft.com/en-us/javascript/api/office-scripts/excelscript/excelscript.rangefill?view=office-scripts&utm_source=openai))
+
+Verified course plan date: 2026-11-04

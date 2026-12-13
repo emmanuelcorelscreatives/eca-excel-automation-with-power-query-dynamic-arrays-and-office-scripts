@@ -1,0 +1,18 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 17: Refresh dependencies
+Resource: Dependencies worksheet starter
+Purpose: A paste-ready example of direct query inputs and source assumptions; replace example names and descriptions with those confirmed in the workbook.
+
+Query or output	Direct input	Source assumption	Used by
+pSourceFolder	Configured folder location	Folder is accessible and points to the intended monthly source	qMonthlyFiles
+qMonthlyFiles	pSourceFolder	Folder selection uses the intended location	qStagedTransactions
+qMonthlyFiles	Monthly CSV files	Files for the required period are present; unintended files are excluded; required columns and formats are consistent	qStagedTransactions
+qStagedTransactions	qMonthlyFiles	Input rows and source-file identity remain available through ingestion	qAcceptedTransactions; qRejectedRows
+qAcceptedTransactions	qStagedTransactions	Only records meeting documented ingestion rules continue	qMappedTransactions
+qRejectedRows	qStagedTransactions	Rejected records retain enough source identification to investigate	Rejected-row output
+qDepartmentLookup	tblDepartmentLookup	Department join codes are populated and unique; required classification is present	qMappedTransactions
+qMappedTransactions	qAcceptedTransactions	Accepted transaction keys are available for matching	qDepartmentMonthSummary; qMappingExceptions
+qMappedTransactions	qDepartmentLookup	Unmatched codes remain identifiable; duplicate lookup keys could multiply rows	qDepartmentMonthSummary; qMappingExceptions
+qDepartmentMonthSummary	qMappedTransactions	Only eligible mapped records enter the department-by-month aggregate	Department-by-month output
+qMappingExceptions	qMappedTransactions	Unmatched department codes remain identifiable	Mapping-exception output
+
+Verified course plan date: 2026-11-04

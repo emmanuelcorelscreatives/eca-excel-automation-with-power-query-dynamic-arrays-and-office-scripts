@@ -1,0 +1,4 @@
+TxnDate,TransactionID,Department,Amount_USD
+2026-09-03,W-001,Sales,400.00
+2026-09-11,W-002,Operations,75.25
+2026-09-26,W-003,Operations,-15.00

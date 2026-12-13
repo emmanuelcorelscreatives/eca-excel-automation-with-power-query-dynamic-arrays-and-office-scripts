@@ -1,0 +1,1 @@
+=SORT(FILTER(tblExceptions[[RecordID]:[Issue]],tblExceptions[Period]=$B$2,"No exceptions"),1,1)

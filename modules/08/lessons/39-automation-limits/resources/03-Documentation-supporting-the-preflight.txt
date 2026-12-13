@@ -1,0 +1,11 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 39: Automation limits
+Resource: Documentation supporting the preflight
+Purpose: Source references for the installation, connection, refresh, and hosted-script distinctions used in the lesson.
+
+Excel product and build: ([support.microsoft.com](https://support.microsoft.com/en-gb/office/lifecycle/lc-account/about-office-what-version-of-office-am-i-using?utm_source=openai))
+Power Query source permissions: ([support.microsoft.com](https://support.microsoft.com/en-us/excel/manage-data-source-settings-and-permissions-power-query?utm_source=openai))
+Queries, loaded results, and refresh details: ([support.microsoft.com](https://support.microsoft.com/en-us/excel/manage-queries-power-query?utm_source=openai))
+Office Scripts availability and requirements: ([learn.microsoft.com](https://learn.microsoft.com/en-us/office/dev/scripts/testing/platform-limits?utm_source=openai))
+Excel for the web source support and Power Automate refresh limits: ([support.microsoft.com](https://support.microsoft.com/en-us/excel/power-query-data-sources-in-excel-versions?utm_source=openai))
+
+Verified course plan date: 2026-11-04

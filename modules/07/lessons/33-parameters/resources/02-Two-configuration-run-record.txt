@@ -1,0 +1,20 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 33: Parameters
+Resource: Two-configuration run record
+Purpose: Provide the input pairs and a place to record the results actually observed in the workbook.
+
+Create two blank destination worksheets named Report_Sep and Report_Oct. Save the finished script as Prepare Period Details. Run 1 inputs: reportingPeriod = 2026-09; outputSheetName = Report_Sep. Run 2 inputs: reportingPeriod = 2026-10; outputSheetName = Report_Oct.
+
+Create a worksheet named Config_Record with these cells:
+A1: Reporting period
+B1: Destination worksheet
+C1: Observed result
+A2: 2026-09
+B2: Report_Sep
+C2: Enter what you observe in Report_Sep!B2:C3 after Run 1.
+A3: 2026-10
+B3: Report_Oct
+C3: Enter what you observe in Report_Oct!B2:C3 after Run 2.
+
+Before filling the observed-result cells, inspect both destination worksheets and compare the periods displayed. The script's destination is a worksheet in the open workbook.
+
+Verified course plan date: 2026-11-04

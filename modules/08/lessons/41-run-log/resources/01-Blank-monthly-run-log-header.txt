@@ -1,0 +1,8 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 41: Run log
+Resource: Blank monthly run log header
+Purpose: Paste this header row into a dedicated run-log sheet, then add one row per attempted or final-outcome event.
+
+Run ID	Period	Source files	Operator	Status	Recorded at	Evidence	Outcome / next action
+
+
+Verified course plan date: 2026-11-04

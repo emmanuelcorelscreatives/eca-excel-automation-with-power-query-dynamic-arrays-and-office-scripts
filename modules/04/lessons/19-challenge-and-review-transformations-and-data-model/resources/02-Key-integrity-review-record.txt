@@ -1,0 +1,14 @@
+Excel Automation with Power Query, Dynamic Arrays and Office Scripts — Lesson 19: Challenge and review: Transformations and data model
+Resource: Key-integrity review record
+Purpose: Retain the seeded input, observed results, approved correction, and evidence that the refreshed summary preserves the accepted total.
+
+Keep this record beside the working-copy workbook.
+
+Before input retained: copy or snapshot of AcceptedRows and the seeded DepartmentMap.
+Before checks: accepted records 5; accepted amount 1050; unmatched key D40 on R004, amount 400; duplicate lookup key D20, lookup rows 2; expanded joined rows 7; expanded joined amount 1300.
+Approved reason for correction: D20 maps to Sales; Sales Legacy is an extra conflicting lookup row. D40 maps to Finance. Record the mapping owner's approval when applying the pattern to a real close.
+Edit made at the lookup source: remove the D20/Sales Legacy row and add D40/Finance. Do not remove either accepted D20 record.
+After refresh: unmatched-key data rows 0; duplicate-key data rows 0; accepted records 5 and amount 1050; expanded joined rows 5 and amount 1050; October summary Operations 100, Sales 250, Support 300, Finance 400; summary amount 1050.
+Retain the before input, failing audit results, corrected lookup, refreshed audit results, joined-detail check, and corrected summary together.
+
+Verified course plan date: 2026-11-04
